@@ -1,0 +1,29 @@
+{
+  "id": "S.14025/10/2002/MS",
+  "title": "MoHFW memo dated 26.05.2015: hearing aid rates and guidelines under CGHS / CS(MA)",
+  "version": "S.14025/10/2002/MS",
+  "effective_from": "2015-05-26",
+  "effective_to": "2017-05-25",
+  "verification": "verified",
+  "source": "https://cghs.mohfw.gov.in/CGHSGrievance/FormFlowXACTION?hmode=ftpFileDownload&fileName=11042025151234_Revision+of+rates+and+guidelines+for+Hearing+aids+under+CGHS+CSMA+rules-+May+2015.pdf&folderName=Circular&isGlobal=1 (found by web search; page images read by the AI at the user's request on 2026-12-04; later changes not checked); conditions set 2026-12-05, based on: Para 3(i) referral to a CGHS/Government ENT specialist, 3(iii) specialist recommendation, para 4 permission to procure and undertaking of no reimbursement in the preceding five years (pages 1-2). Drafted by the AI from the document on 2026-12-05, please confirm.",
+  "allows_exception": false,
+  "conditions": [
+    {
+      "topic": "ent_referral",
+      "required_value": "yes"
+    },
+    {
+      "topic": "prescription",
+      "required_value": "yes"
+    },
+    {
+      "topic": "prior_permission",
+      "required_value": "yes"
+    },
+    {
+      "topic": "no_claim_in_last_5_years",
+      "required_value": "yes"
+    }
+  ],
+  "synthetic": false
+}

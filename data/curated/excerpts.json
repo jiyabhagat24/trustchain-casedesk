@@ -1,0 +1,433 @@
+{
+  "_note": "Hand-curated PRE-DECISION material only. Never put ruling text here. Claim tags are manual annotations of what each passage says; a verified quote proves a party said it, not that it is true.",
+  "C01": {
+    "program_family": "adip_scheme",
+    "category": "individual_assistance",
+    "split": "blind",
+    "document": {
+      "id": "D1",
+      "title": "Delhi State Commissioner order file, case 301/1093/2018/05",
+      "sha256": "e1ddcbeca33378be9be89278f985d5ed53ea3390d1b18a1c572cef94e7dedeac",
+      "verification_method": "copied from PDF text layer, 2026-12-03"
+    },
+    "position_claims": {
+      "position_a": {
+        "type": "restriction_cited",
+        "topic": "device_eligibility",
+        "value": "over_cap"
+      },
+      "position_b": {
+        "type": "exception_ground",
+        "topic": "device_adequacy",
+        "value": "inadequate"
+      }
+    },
+    "excerpts": [
+      {
+        "page": 2,
+        "paragraph": "2",
+        "party": "respondent",
+        "text": "The Institute does not provide assistive devices made of imported material (Endolite) as it exceeds the stipulated cost of Rs.10,000/- per device under the scheme of the Govt. of India.",
+        "claim": {
+          "type": "restriction_cited",
+          "topic": "device_eligibility",
+          "value": "over_cap"
+        }
+      },
+      {
+        "page": 2,
+        "paragraph": "3",
+        "party": "applicant",
+        "text": "he stated that the calliper provided under ADIP Scheme of DEPwD did not meet the requirements of most persons with disabilities. These bend very soon and do not have auto flexibility.",
+        "claim": {
+          "type": "exception_ground",
+          "topic": "device_adequacy",
+          "value": "inadequate"
+        }
+      },
+      {
+        "page": 3,
+        "paragraph": "6",
+        "party": "respondent",
+        "text": "the Department at present did not have any scheme to provide Aids & Assistive Devices to persons with disabilities.",
+        "claim": {
+          "type": "fact",
+          "topic": "state_scheme",
+          "value": "none"
+        }
+      }
+    ],
+    "policy_refs": [
+      {
+        "id": "ADIP-HISTORICAL-CAP",
+        "title": "Historical ADIP scheme cost cap (INR 10,000 per device) as cited by the institute"
+      }
+    ],
+    "gap_keys": [
+      "operative_policy",
+      "assessment"
+    ]
+  },
+  "C02": {
+    "program_family": "medical_reimbursement",
+    "category": "individual_reimbursement",
+    "split": "development",
+    "document": {
+      "id": "D1",
+      "title": "CCPD order file, case 4345/1022/2015",
+      "sha256": "855b4c77853ceebd811fb8752a6647732b771d1fb6311b69426e21864407e7c6",
+      "verification_method": "manual transcription from scanned page images (no text layer), 2026-12-03; spot-check before relying on it"
+    },
+    "position_claims": {
+      "position_a": {
+        "type": "restriction_cited",
+        "topic": "reimbursement_eligibility",
+        "value": "not_eligible"
+      },
+      "position_b": {
+        "type": "exception_ground",
+        "topic": "reimbursement_eligibility",
+        "value": "should_be_reimbursed"
+      }
+    },
+    "excerpts": [
+      {
+        "page": 2,
+        "paragraph": "4",
+        "party": "applicant",
+        "text": "He preferred to get his son's surgery done at Cumbada Hill Hospital, a private Hospital in Mumbai as no other government hospitals were performing Cochlear implant surgery at that time.",
+        "bbox": [
+          0.28,
+          0.228,
+          0.99,
+          0.292
+        ],
+        "claim": {
+          "type": "exception_ground",
+          "topic": "public_provision",
+          "value": "unavailable"
+        }
+      },
+      {
+        "page": 2,
+        "paragraph": "4",
+        "party": "applicant",
+        "text": "the permission was not granted with the observation that his application is not as per provisions of the Rules of the Government of India.",
+        "bbox": [
+          0.28,
+          0.28,
+          0.99,
+          0.352
+        ],
+        "claim": {
+          "type": "fact",
+          "topic": "prior_permission",
+          "value": "refused_by_department"
+        }
+      },
+      {
+        "page": 2,
+        "paragraph": "4",
+        "party": "applicant",
+        "text": "He represented to the Ministry of Health and got the permission of the Ministry of Health and submitted papers to his Department but the Department did not grant permission",
+        "bbox": [
+          0.28,
+          0.337,
+          0.99,
+          0.416
+        ],
+        "claim": {
+          "type": "fact",
+          "topic": "prior_permission",
+          "value": "granted_by_health_ministry"
+        }
+      },
+      {
+        "page": 2,
+        "paragraph": "5",
+        "party": "respondent",
+        "text": "So they have no relevant papers to examine this case and to give reply.",
+        "bbox": [
+          0.28,
+          0.56,
+          0.99,
+          0.7
+        ],
+        "claim": {
+          "type": "fact",
+          "topic": "department_record",
+          "value": "incomplete"
+        }
+      },
+      {
+        "page": 3,
+        "paragraph": "8",
+        "party": "respondent",
+        "text": "As per Para 3 & 7 of Government of India, Ministry of Health & Family Welfare's O.M. dated 12.06.2009, the complainant does not fulfill the conditions prescribed for reimbursement of cost of Cochlear Implant Surgery.",
+        "bbox": [
+          0.28,
+          0.207,
+          0.99,
+          0.303
+        ],
+        "claim": {
+          "type": "restriction_cited",
+          "topic": "reimbursement_eligibility",
+          "value": "not_eligible"
+        }
+      },
+      {
+        "page": 3,
+        "paragraph": "8",
+        "party": "respondent",
+        "text": "However, they will consider the reimbursement after receipt of complete documents from IGP, Western Centre, Mumbai, who is the Controlling Officer for the unit in which the complainant is working. Financial Powers with the Director-General are upto Rs.2 Lakhs only. Thereafter the case will be referred to the Ministry of Health Affairs.",
+        "bbox": [
+          0.28,
+          0.288,
+          0.99,
+          0.374
+        ],
+        "claim": {
+          "type": "exception_route",
+          "topic": "referral",
+          "value": "available_after_documents"
+        }
+      }
+    ],
+    "policy_refs": [
+      {
+        "id": "MOHFW-OM-2009-06-12",
+        "title": "MoHFW Office Memorandum dated 12.06.2009, paras 3 and 7"
+      }
+    ],
+    "gap_keys": [
+      "operative_policy",
+      "authorization_record"
+    ]
+  },
+  "C03": {
+    "program_family": "medical_reimbursement",
+    "category": "individual_reimbursement",
+    "split": "blind",
+    "document": {
+      "id": "D1",
+      "title": "CCPD order file, case CCPD-AD-0020/2026",
+      "sha256": "54a1300d839d90d3ce0ed5ddafd7008128d6f8ab569b38167566efca5ec88141",
+      "verification_method": "copied from PDF text layer, 2026-12-03"
+    },
+    "position_claims": {
+      "position_a": {
+        "type": "restriction_cited",
+        "topic": "bilateral_coverage",
+        "value": "unilateral_only"
+      },
+      "position_b": {
+        "type": "exception_ground",
+        "topic": "medical_need",
+        "value": "bilateral_recommended"
+      }
+    },
+    "excerpts": [
+      {
+        "page": 1,
+        "paragraph": "2",
+        "party": "applicant",
+        "text": "He submitted that the existing CGHS Office Memorandum dated 12.06.2009 permits reimbursement only for unilateral cochlear implantation",
+        "claim": {
+          "type": "restriction_cited",
+          "topic": "bilateral_coverage",
+          "value": "unilateral_only"
+        }
+      },
+      {
+        "page": 2,
+        "paragraph": "2",
+        "party": "applicant",
+        "text": "According to the complainant, bilateral cochlear implantation has been medically recommended for better hearing outcomes, particularly in noisy environments, and early intervention is important for the child's development.",
+        "claim": {
+          "type": "exception_ground",
+          "topic": "medical_need",
+          "value": "bilateral_recommended"
+        }
+      },
+      {
+        "page": 2,
+        "paragraph": "3",
+        "party": "respondent",
+        "text": "The representative of CGHS acknowledged that the policy governing cochlear implants was issued in 2009 and that no revision of the prescribed rates has taken place thereafter.",
+        "claim": {
+          "type": "fact",
+          "topic": "policy_revision",
+          "value": "not_revised"
+        }
+      }
+    ],
+    "policy_refs": [
+      {
+        "id": "MOHFW-OM-2009-06-12",
+        "title": "CGHS Office Memorandum dated 12.06.2009"
+      }
+    ],
+    "gap_keys": [
+      "assessment",
+      "operative_policy"
+    ],
+    "position_parties": [
+      "applicant",
+      "applicant"
+    ]
+  },
+  "C04": {
+    "program_family": "medical_reimbursement",
+    "category": "individual_reimbursement",
+    "split": "blind",
+    "document": {
+      "id": "D1",
+      "title": "CCPD order file, case CCPD-AD-0143/2026",
+      "sha256": "deae3dcf48c0417eb5ab8c9b0050c6a78bfc7f0412ad1ffac3a0468bb745186e",
+      "verification_method": "copied from PDF text layer, 2026-12-03"
+    },
+    "position_claims": {
+      "position_a": {
+        "type": "fact",
+        "topic": "finance_concurrence",
+        "value": "not_required"
+      },
+      "position_b": {
+        "type": "fact",
+        "topic": "finance_concurrence",
+        "value": "scrutiny_required"
+      }
+    },
+    "excerpts": [
+      {
+        "page": 1,
+        "paragraph": "1.1",
+        "party": "applicant",
+        "text": "despite the Office Memorandum dated 16.02.2026 issued by the Ministry of Health & Family Welfare, which dispenses with the requirement of prior concurrence of the Integrated Finance Division (IFD) for medical reimbursement claims up to",
+        "claim": {
+          "type": "fact",
+          "topic": "finance_concurrence",
+          "value": "not_required"
+        }
+      },
+      {
+        "page": 2,
+        "paragraph": "3.1",
+        "party": "respondent",
+        "text": "It was submitted that the claim was processed in accordance with the applicable instructions",
+        "claim": {
+          "type": "fact",
+          "topic": "finance_concurrence",
+          "value": "scrutiny_required"
+        }
+      }
+    ],
+    "policy_refs": [
+      {
+        "id": "MOHFW-OM-2026-02-16",
+        "title": "MoHFW Office Memorandum dated 16.02.2026"
+      },
+      {
+        "id": "DEPWD-OM-2025-09-22",
+        "title": "DEPwD Office Memorandum dated 22.09.2025"
+      }
+    ],
+    "gap_keys": [
+      "operative_policy",
+      "authorization_record"
+    ],
+    "position_parties": [
+      "applicant",
+      "respondent"
+    ]
+  },
+  "C05": {
+    "program_family": "medical_reimbursement",
+    "category": "grouped_summary",
+    "split": "excluded",
+    "document": null,
+    "position_claims": {},
+    "excerpts": [],
+    "policy_refs": [
+      {
+        "id": "CGHS-CI-ADVANCE",
+        "title": "CGHS cochlear implant advance guidelines (version unknown)"
+      }
+    ],
+    "gap_keys": [
+      "original_decision",
+      "operative_policy"
+    ]
+  },
+  "G01": {
+    "program_family": "procurement",
+    "category": "procurement",
+    "split": "blind",
+    "case": {
+      "case_number": "15001/1101/2023",
+      "date": "2025-01-08",
+      "date_basis": "Hearing-II, the latest earlier proceeding used as input",
+      "authority": "Chief Commissioner for Persons with Disabilities",
+      "program": "Government e-Marketplace (GeM) procurement",
+      "device": "Assistive devices including cochlear implants",
+      "issue_type": "Availability and accessibility of assistive devices on the procurement portal",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2025/10/2025102243312271.pdf",
+      "predecision": {
+        "question": "What should happen about the availability and accessibility of assistive devices on GeM?",
+        "position_a": "GeM said procurement through GeM is mandatory only for listed items and reported category additions.",
+        "position_b": "The suo motu proceeding concerned non-availability of accessible products for persons with disabilities on GeM.",
+        "locator": "pp. 2-3, sections 2.1 and 4.1-4.2 (earlier proceedings as recounted)",
+        "missing_evidence": [
+          "Original records of proceedings dated 28.08.2024 and 06.03.2025",
+          "Cochlear implant transaction data"
+        ]
+      }
+    },
+    "document": {
+      "id": "D1",
+      "title": "CCPD order file, case 15001/1101/2023 (earlier-proceedings sections only)",
+      "sha256": "168ace15944b753a43e0aae0fc7efe440cb9454dff35d1d04e9f2b7b13c7c97c",
+      "verification_method": "copied from PDF text layer, 2026-12-03"
+    },
+    "position_claims": {},
+    "excerpts": [
+      {
+        "page": 2,
+        "paragraph": "2.1",
+        "party": "respondent",
+        "text": "the GeM stated that procurement is mandatory on GeM only for items listed there; where categories do not exist, Ministries may procure independently or request the creation of new categories.",
+        "claim": {
+          "type": "fact",
+          "topic": "procurement_route",
+          "value": "independent_allowed"
+        }
+      },
+      {
+        "page": 2,
+        "paragraph": "4.1",
+        "party": "record",
+        "text": "This Court recorded systemic issues: limited range of assistive products, inaccessible",
+        "claim": {
+          "type": "fact",
+          "topic": "portal_accessibility",
+          "value": "issues_recorded"
+        }
+      }
+    ],
+    "policy_refs": [
+      {
+        "id": "GFR-2017-RULE-149",
+        "title": "General Financial Rules 2017, Rule 149"
+      }
+    ],
+    "gap_keys": [
+      "authorization_record",
+      "assessment"
+    ],
+    "position_parties": [
+      "respondent",
+      "record"
+    ]
+  }
+}

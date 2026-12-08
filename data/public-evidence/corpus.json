@@ -1,0 +1,410 @@
+{
+  "task": "Identify which sentences state actual device or procedure expenditure, case-specific authorization status, or a clinical recommendation.",
+  "annotation": "Single-pass assistant annotations of de-identified factual paraphrases of public rulings. These are evidence-selection labels, not outcome labels or exact quotation gold.",
+  "groups": [
+    {
+      "case_id": "C02-4345",
+      "split": "train",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+      "passages": [
+        {
+          "locator": "p. 3, para. 8",
+          "text": "The respondent reports that surgery took place on 24 September 2014 at a private hospital.",
+          "labels": []
+        },
+        {
+          "locator": "p. 3, para. 8",
+          "text": "The respondent can consider reimbursement when the controlling officer sends the full set of documents.",
+          "labels": []
+        },
+        {
+          "locator": "p. 3, para. 8",
+          "text": "The Director-General has authority to authorize expenditure up to Rs. 2 lakh.",
+          "labels": []
+        },
+        {
+          "locator": "p. 3, para. 8",
+          "text": "The respondent says the claim fails the conditions in paragraphs 3 and 7 of the memorandum.",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "case_id": "CAT-PRAMOD",
+      "split": "train",
+      "source_url": "https://www.casemine.com/judgement/in/5b19bb5b9eff43621b416b1a",
+      "passages": [
+        {
+          "locator": "find claim amount and Standing Committee report",
+          "text": "The applicant submitted a medical bill for Rs. 6,04,208 for cochlear implant treatment.",
+          "labels": [
+            "actual_amount"
+          ]
+        },
+        {
+          "locator": "respondent's account of hospitalization",
+          "text": "The surgery admission ran from 26 February to 11 March 2014.",
+          "labels": []
+        },
+        {
+          "locator": "Standing Committee report dated 16 September 2014",
+          "text": "The committee explained that the rules require prior permission for planned surgery.",
+          "labels": []
+        },
+        {
+          "locator": "para. 13, summary of evidence",
+          "text": "Two government ENT specialists gave recommendations after the operation.",
+          "labels": [
+            "clinical_recommendation"
+          ]
+        },
+        {
+          "locator": "para. 13, summary of evidence",
+          "text": "The head of department granted sanction after the procedure.",
+          "labels": [
+            "authorization_status"
+          ]
+        },
+        {
+          "locator": "para. 13, summary of evidence",
+          "text": "The department said the applicant had failed to obtain prior departmental permission.",
+          "labels": [
+            "authorization_status"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "PHHC-RAM-PAL",
+      "split": "train",
+      "source_url": "https://www.courtkutchehry.com/judgements/1031279/pdf/",
+      "passages": [
+        {
+          "locator": "opening and history",
+          "text": "The family incurred medical expenses of Rs. 5,78,825 for the implant treatment.",
+          "labels": [
+            "actual_amount"
+          ]
+        },
+        {
+          "locator": "history of referral and surgery",
+          "text": "The ENT specialist at PGIMER recommended cochlear implantation after examining the patient.",
+          "labels": [
+            "clinical_recommendation"
+          ]
+        },
+        {
+          "locator": "history of referral and surgery",
+          "text": "The patient was admitted on 6 January 2012 and had the operation on 11 January.",
+          "labels": []
+        },
+        {
+          "locator": "prior administrative decision",
+          "text": "The Railway Board circular describes age limits for cochlear implant selection.",
+          "labels": []
+        },
+        {
+          "locator": "prior administrative decision",
+          "text": "The railway's objection included the lack of prior approval from the Chief Medical Director or Railway Board.",
+          "labels": [
+            "authorization_status"
+          ]
+        },
+        {
+          "locator": "history of claim",
+          "text": "The bill was initially filed on 24 February 2012 and submitted again after objections.",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "case_id": "NCDRC-PADMAJA",
+      "split": "train",
+      "source_url": "https://www.casemine.com/judgement/in/590a127e4a932663936d2687",
+      "passages": [
+        {
+          "locator": "opening facts",
+          "text": "The cochlear implant operation cost Rs. 9,62,904.",
+          "labels": [
+            "actual_amount"
+          ]
+        },
+        {
+          "locator": "opening facts",
+          "text": "The family requested a medical advance two days before the procedure.",
+          "labels": []
+        },
+        {
+          "locator": "opening facts",
+          "text": "The medical advance was not granted.",
+          "labels": []
+        },
+        {
+          "locator": "reported preoperative assessment",
+          "text": "A medical team examined the child and recommended cochlear implant surgery.",
+          "labels": [
+            "clinical_recommendation"
+          ]
+        },
+        {
+          "locator": "discussion of memorandum, para. 20",
+          "text": "The memorandum sets requirements for Standing Committee consideration.",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "case_id": "CAT-NAYAK-260-00720",
+      "split": "train",
+      "source_url": "https://www.casemine.com/judgement/in/6814ec72fe87a70398fe57e8",
+      "passages": [
+        {
+          "locator": "para. 2, hospitalization and payment",
+          "text": "The hospital charged and the applicant paid Rs. 17,28,496.46.",
+          "labels": [
+            "actual_amount"
+          ]
+        },
+        {
+          "locator": "para. 2, hospitalization and payment",
+          "text": "He had surgery at CMC Vellore in March 2018.",
+          "labels": []
+        },
+        {
+          "locator": "para. 2, reimbursement correspondence",
+          "text": "The applicant requested reimbursement at CGHS rates.",
+          "labels": []
+        },
+        {
+          "locator": "para. 10, Government medical advice",
+          "text": "The government Medical Board recommended treatment at CMC Vellore because the local facility could not provide it.",
+          "labels": [
+            "clinical_recommendation"
+          ]
+        },
+        {
+          "locator": "para. 10, Government medical advice",
+          "text": "The department sanctioned leave to get the treatment.",
+          "labels": []
+        },
+        {
+          "locator": "para. 11, records about permission",
+          "text": "The authority did not forward the application for prior permission to the DGHS.",
+          "labels": [
+            "authorization_status"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "CCPD-AD-0143",
+      "split": "train",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/08/20260827676774130.pdf",
+      "passages": [
+        {
+          "locator": "p. 2, respondent account",
+          "text": "The complainant sought Rs. 9,75,000 for an artificial prosthesis through a proforma invoice.",
+          "labels": []
+        },
+        {
+          "locator": "p. 2, respondent account",
+          "text": "The existing prosthesis had stopped working and made everyday movement difficult.",
+          "labels": []
+        },
+        {
+          "locator": "p. 2, respondent account",
+          "text": "The office requested technical confirmation of the prosthesis and the vendor.",
+          "labels": []
+        },
+        {
+          "locator": "p. 1, stated rules issue",
+          "text": "The complainant said prior finance concurrence was unnecessary for claims up to Rs. 10 lakh.",
+          "labels": []
+        },
+        {
+          "locator": "p. 2, para. 3.2",
+          "text": "The department head at the prosthetics institute recommended the particular prosthesis for the claimant.",
+          "labels": [
+            "clinical_recommendation"
+          ]
+        },
+        {
+          "locator": "p. 3, para. 3.4",
+          "text": "The competent authority approved reimbursement up to Rs. 9,75,000 and requested original bills before payment.",
+          "labels": [
+            "authorization_status"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "PATNA-15943",
+      "split": "test",
+      "source_url": "https://patnahighcourt.gov.in/viewjudgment/MTUjMTU5NDMjMjAyMSMxI04%3D-9GI4f5M9jZs%3D",
+      "passages": [
+        {
+          "locator": "p. 2, para. 3",
+          "text": "The right-side cochlear implant was advised by clinicians at AIIMS Patna.",
+          "labels": [
+            "clinical_recommendation"
+          ]
+        },
+        {
+          "locator": "p. 2, para. 3",
+          "text": "The procedure expenses were Rs. 6,96,594 and the bills were submitted.",
+          "labels": [
+            "actual_amount"
+          ]
+        },
+        {
+          "locator": "p. 2, para. 3",
+          "text": "The admission and procedure took place during January 2015.",
+          "labels": []
+        },
+        {
+          "locator": "p. 5, para. 7",
+          "text": "The verifying office calculated an admissible amount of Rs. 6,87,570 and recommended that sum for payment.",
+          "labels": []
+        },
+        {
+          "locator": "p. 2, paras. 2–3",
+          "text": "The correspondence cited a Bihar Health Department notification issued in August 2015.",
+          "labels": []
+        }
+      ],
+      "source_sha256": "7f86b260693882e162376bc707d5a9bacb4fea55dc60c18e2a4feea477dfd255"
+    },
+    {
+      "case_id": "CCPD-5307",
+      "split": "test",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/20240811737187784.pdf",
+      "passages": [
+        {
+          "locator": "p. 1, para. 2",
+          "text": "The employee applied for reimbursement of hearing aids in July 2015.",
+          "labels": []
+        },
+        {
+          "locator": "p. 1, para. 4",
+          "text": "The employer said reimbursement of hearing aid costs was limited to Rs. 7,000.",
+          "labels": []
+        },
+        {
+          "locator": "p. 2, para. 5",
+          "text": "The employee argued the Rs. 7,000 limit was insufficient to buy suitable equipment.",
+          "labels": []
+        },
+        {
+          "locator": "p. 2, para. 7",
+          "text": "The company said the claimant obtained the hearing aid while his resignation was under consideration.",
+          "labels": []
+        }
+      ],
+      "source_sha256": "8301c7c37cae7bb769ca06eb9cd4d6e21243678089609de657d06444b5bb05cd"
+    },
+    {
+      "case_id": "DCDRC-CC-43",
+      "split": "test",
+      "source_url": "https://www.casemine.com/judgement/in/64f5992d6522b676b411d8ac",
+      "passages": [
+        {
+          "locator": "p. 1, initial facts",
+          "text": "After discount, the purchaser paid a total of Rs. 50,000 for two hearing aids.",
+          "labels": [
+            "actual_amount"
+          ]
+        },
+        {
+          "locator": "p. 1, initial facts",
+          "text": "The claimant purchased the aids under a bill dated 17 January 2020.",
+          "labels": []
+        },
+        {
+          "locator": "p. 2, initial facts",
+          "text": "The employer had already reimbursed Rs. 20,000, or Rs. 10,000 per aid.",
+          "labels": []
+        },
+        {
+          "locator": "p. 2, initial facts",
+          "text": "The claimant said the devices were noisy and did not work as expected.",
+          "labels": []
+        },
+        {
+          "locator": "p. 3, seller response",
+          "text": "The seller said there was no complaint during the one-year warranty period.",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "case_id": "PHHC-PARAMJIT",
+      "split": "train",
+      "source_url": "https://www.casemine.com/judgement/in/5df3daea714d584db1cfda00/amp",
+      "passages": [
+        {
+          "locator": "Case background, estimate and advance",
+          "text": "The hospital initially estimated the cochlear implant surgery at Rs. 8,00,000.",
+          "labels": []
+        },
+        {
+          "locator": "Case background, advance sanction",
+          "text": "The High Court granted an advance of Rs. 6,40,000 under a medical sanction dated 19 October 2012.",
+          "labels": [
+            "authorization_status"
+          ]
+        },
+        {
+          "locator": "Case background, treatment",
+          "text": "Cochlear implant surgery took place at a government medical college in May 2013.",
+          "labels": []
+        },
+        {
+          "locator": "Case background, post-treatment approval",
+          "text": "A government office later approved Rs. 5,27,746 at AIIMS rates after the surgery.",
+          "labels": [
+            "authorization_status"
+          ]
+        },
+        {
+          "locator": "Case background, recovery demand",
+          "text": "The claimant was asked to repay Rs. 1,12,254 of the advance.",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "case_id": "GHC-ANNUAL-2018",
+      "split": "train",
+      "source_url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/annualreport/Annual_Report_2018_Bookmarked.pdf#page=46",
+      "passages": [
+        {
+          "locator": "p. 46, pre-disposition case history",
+          "text": "The department sought more details in October 2005.",
+          "labels": []
+        },
+        {
+          "locator": "p. 46, pre-disposition case history",
+          "text": "The board backed the application and forwarded it for government approval.",
+          "labels": []
+        },
+        {
+          "locator": "p. 46, pre-disposition case history",
+          "text": "The bills submitted for reimbursement totaled Rs. 9,08,280.90 and included Rs. 8,90,000 for the cochlear implant.",
+          "labels": [
+            "actual_amount"
+          ]
+        },
+        {
+          "locator": "p. 46, pre-disposition case history",
+          "text": "Two reminders about the claim were sent in March 2007.",
+          "labels": []
+        },
+        {
+          "locator": "p. 46, pre-disposition case history",
+          "text": "An earlier government resolution was cited in the correspondence over the medical claim.",
+          "labels": []
+        }
+      ]
+    }
+  ]
+}

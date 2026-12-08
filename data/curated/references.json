@@ -1,0 +1,44 @@
+{
+  "_note": "ANSWER SIDE ONLY. Read by the importer and written to data/answer_key. The decision engine and extractor never read this file.",
+  "C01": {
+    "normalized_label": null, "label_status": "UNMAPPED", "evaluation_eligible": true, "verification": "source_verified",
+    "locator": "p. 7, paras. 17-18",
+    "verified_quote": "It is recommended that the respondent should frame a scheme for providing aids and appliances including motorised vehicles",
+    "note": "Joint disposal of 301/1093/2018 and 488/1093/2018. Count once.",
+    "joint_case_numbers": ["301/1093/2018/05", "488/1093/2018/09"]
+  },
+  "C02": {
+    "normalized_label": "CONSIDER_EXCEPTION", "label_status": "MAPPED", "evaluation_eligible": true, "verification": "source_verified",
+    "locator": "p. 3, para. 9",
+    "verified_quote": "reimbursement to the extant permissible restricting the reimbursement to the charges for same procedure in a Government hospital may be considered by the respondents favourably and, if necessary, relaxation may be obtained from the Competent Authority"
+  },
+  "C03": {
+    "normalized_label": null, "label_status": "OUT_OF_SCOPE", "evaluation_eligible": true, "verification": "source_verified",
+    "locator": "p. 2, directions i-iii",
+    "verified_quote": "The respondent shall endeavour to complete the review of the policy concerning cochlear implants"
+  },
+  "C04": {
+    "normalized_label": null, "label_status": "UNMAPPED", "evaluation_eligible": true, "verification": "source_verified",
+    "locator": "pp. 3-4, paras. 3.4 and 5-7",
+    "verified_quote": "Accordingly, the case is disposed of.",
+    "note": "Closed after the department reported approval. The Commissioner did not rule on the scrutiny question.",
+    "implementation_outcome": {"status": "approval_reported", "detail": "Competent Authority approval of up to INR 975,000 reported, subject to original bills.", "payment_confirmed": null, "device_delivered": null}
+  },
+  "C05": {
+    "normalized_label": "APPROVE", "label_status": "MAPPED", "evaluation_eligible": false, "verification": "summary_only",
+    "locator": "Medical Reimbursement for Cochlear Implants",
+    "verified_quote": null,
+    "note": "Grouped success-story summary; original orders not located. Not usable for evaluation or learning.",
+    "implementation_outcome": {"status": "advances_sanctioned_reported", "detail": "Advances reported sanctioned up to INR 480,000 or actual cost, whichever was lower.", "payment_confirmed": null, "device_delivered": null}
+  },
+  "G01": {
+    "normalized_label": null, "label_status": "OUT_OF_SCOPE", "evaluation_eligible": true, "verification": "source_verified",
+    "date": "2025-10-16",
+    "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2025/10/2025102243312271.pdf",
+    "source_sha256": "168ace15944b753a43e0aae0fc7efe440cb9454dff35d1d04e9f2b7b13c7c97c",
+    "locator": "pp. 4-7, section 6 and para 7",
+    "summary": "Procurement recommendations on accessibility-by-design, conformance, onboarding, reporting and training; case disposed of in those terms.",
+    "disposition_type": "procurement_recommendations",
+    "verified_quote": "The following recommendations are made to the Respondents"
+  }
+}

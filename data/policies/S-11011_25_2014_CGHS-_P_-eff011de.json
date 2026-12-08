@@ -1,0 +1,17 @@
+{
+  "id": "S-11011/25/2014/CGHS-(P)",
+  "title": "MoHFW memo dated 08.07.2014: artificial limbs, braces and mobility aids for CGHS / CS(MA)",
+  "version": "S-11011/25/2014/CGHS-(P)",
+  "effective_from": "2014-07-08",
+  "effective_to": null,
+  "verification": "verified",
+  "source": "https://www.cbse.gov.in/cbsenew/personnel_cir//Circular%20of%20Artificial%20appliances-28.08.2019.pdf (found by web search; page images read by the AI at the user's request on 2026-12-04; later changes not checked); conditions set 2026-12-05, based on: Para 3(v): the appliance must be prescribed by a Professor/Senior Specialist or equivalent in a Government hospital (page 3 of the CBSE copy). Re-issue periods and high-end limits apply only to some claims, so they are not listed. Drafted by the AI from the document on 2026-12-05, please confirm.",
+  "allows_exception": false,
+  "conditions": [
+    {
+      "topic": "prescription",
+      "required_value": "yes"
+    }
+  ],
+  "synthetic": false
+}

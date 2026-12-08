@@ -1,0 +1,246 @@
+{
+  "case_id": "C02",
+  "case_number": "4345/1022/2015",
+  "date": "2016-04-21",
+  "date_basis": null,
+  "authority": "Chief Commissioner for Persons with Disabilities",
+  "program": "CGHS reimbursement",
+  "program_family": "medical_reimbursement",
+  "category": "individual_reimbursement",
+  "device": "Cochlear implant",
+  "issue_type": "Private hospital restrictions versus claimed lack of timely government provision",
+  "request": "Should the private-hospital claim be refused outright or considered for limited reimbursement or relaxation?",
+  "positions": {
+    "position_a": "The respondent cited paras. 3 and 7 of the 12 June 2009 memorandum and said the private hospital case did not meet the conditions.",
+    "position_b": "The applicant said timely treatment in a government hospital was unavailable and sought reimbursement within the ceiling."
+  },
+  "documents": [
+    {
+      "id": "D0",
+      "title": "Annotated dataset summaries",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+      "path": null,
+      "sha256": null
+    },
+    {
+      "id": "D1",
+      "title": "CCPD order file, case 4345/1022/2015",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+      "path": null,
+      "sha256": "855b4c77853ceebd811fb8752a6647732b771d1fb6311b69426e21864407e7c6"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "document_id": "D0",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+      "source_path": null,
+      "page": null,
+      "paragraph": null,
+      "locator": "pp. 2–3, paras. 4 and 8",
+      "kind": "summary",
+      "party": "respondent",
+      "text": "The respondent cited paras. 3 and 7 of the 12 June 2009 memorandum and said the private hospital case did not meet the conditions.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": null,
+      "claim": {
+        "type": "restriction_cited",
+        "topic": "reimbursement_eligibility",
+        "value": "not_eligible"
+      }
+    },
+    {
+      "id": "E2",
+      "document_id": "D0",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+      "source_path": null,
+      "page": null,
+      "paragraph": null,
+      "locator": "pp. 2–3, paras. 4 and 8",
+      "kind": "summary",
+      "party": "applicant",
+      "text": "The applicant said timely treatment in a government hospital was unavailable and sought reimbursement within the ceiling.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": null,
+      "claim": {
+        "type": "exception_ground",
+        "topic": "reimbursement_eligibility",
+        "value": "should_be_reimbursed"
+      }
+    },
+    {
+      "id": "E3",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+      "source_path": null,
+      "page": 2,
+      "paragraph": "4",
+      "locator": "p. 2, para. 4",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "He preferred to get his son's surgery done at Cumbada Hill Hospital, a private Hospital in Mumbai as no other government hospitals were performing Cochlear implant surgery at that time.",
+      "bbox": [
+        0.28,
+        0.228,
+        0.99,
+        0.292
+      ],
+      "bbox_basis": "approximate, placed by hand on the scanned page",
+      "verification": "manual transcription from scanned page images (no text layer), 2026-12-03; spot-check before relying on it",
+      "claim": {
+        "type": "exception_ground",
+        "topic": "public_provision",
+        "value": "unavailable"
+      }
+    },
+    {
+      "id": "E4",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+      "source_path": null,
+      "page": 2,
+      "paragraph": "4",
+      "locator": "p. 2, para. 4",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "the permission was not granted with the observation that his application is not as per provisions of the Rules of the Government of India.",
+      "bbox": [
+        0.28,
+        0.28,
+        0.99,
+        0.352
+      ],
+      "bbox_basis": "approximate, placed by hand on the scanned page",
+      "verification": "manual transcription from scanned page images (no text layer), 2026-12-03; spot-check before relying on it",
+      "claim": {
+        "type": "fact",
+        "topic": "prior_permission",
+        "value": "refused_by_department"
+      }
+    },
+    {
+      "id": "E5",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+      "source_path": null,
+      "page": 2,
+      "paragraph": "4",
+      "locator": "p. 2, para. 4",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "He represented to the Ministry of Health and got the permission of the Ministry of Health and submitted papers to his Department but the Department did not grant permission",
+      "bbox": [
+        0.28,
+        0.337,
+        0.99,
+        0.416
+      ],
+      "bbox_basis": "approximate, placed by hand on the scanned page",
+      "verification": "manual transcription from scanned page images (no text layer), 2026-12-03; spot-check before relying on it",
+      "claim": {
+        "type": "fact",
+        "topic": "prior_permission",
+        "value": "granted_by_health_ministry"
+      }
+    },
+    {
+      "id": "E6",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+      "source_path": null,
+      "page": 2,
+      "paragraph": "5",
+      "locator": "p. 2, para. 5",
+      "kind": "verified_quote",
+      "party": "respondent",
+      "text": "So they have no relevant papers to examine this case and to give reply.",
+      "bbox": [
+        0.28,
+        0.56,
+        0.99,
+        0.7
+      ],
+      "bbox_basis": "approximate, placed by hand on the scanned page",
+      "verification": "manual transcription from scanned page images (no text layer), 2026-12-03; spot-check before relying on it",
+      "claim": {
+        "type": "fact",
+        "topic": "department_record",
+        "value": "incomplete"
+      }
+    },
+    {
+      "id": "E7",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+      "source_path": null,
+      "page": 3,
+      "paragraph": "8",
+      "locator": "p. 3, para. 8",
+      "kind": "verified_quote",
+      "party": "respondent",
+      "text": "As per Para 3 & 7 of Government of India, Ministry of Health & Family Welfare's O.M. dated 12.06.2009, the complainant does not fulfill the conditions prescribed for reimbursement of cost of Cochlear Implant Surgery.",
+      "bbox": [
+        0.28,
+        0.207,
+        0.99,
+        0.303
+      ],
+      "bbox_basis": "approximate, placed by hand on the scanned page",
+      "verification": "manual transcription from scanned page images (no text layer), 2026-12-03; spot-check before relying on it",
+      "claim": {
+        "type": "restriction_cited",
+        "topic": "reimbursement_eligibility",
+        "value": "not_eligible"
+      }
+    },
+    {
+      "id": "E8",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+      "source_path": null,
+      "page": 3,
+      "paragraph": "8",
+      "locator": "p. 3, para. 8",
+      "kind": "verified_quote",
+      "party": "respondent",
+      "text": "However, they will consider the reimbursement after receipt of complete documents from IGP, Western Centre, Mumbai, who is the Controlling Officer for the unit in which the complainant is working. Financial Powers with the Director-General are upto Rs.2 Lakhs only. Thereafter the case will be referred to the Ministry of Health Affairs.",
+      "bbox": [
+        0.28,
+        0.288,
+        0.99,
+        0.374
+      ],
+      "bbox_basis": "approximate, placed by hand on the scanned page",
+      "verification": "manual transcription from scanned page images (no text layer), 2026-12-03; spot-check before relying on it",
+      "claim": {
+        "type": "exception_route",
+        "topic": "referral",
+        "value": "available_after_documents"
+      }
+    }
+  ],
+  "policy_refs": [
+    {
+      "id": "MOHFW-OM-2009-06-12",
+      "title": "MoHFW Office Memorandum dated 12.06.2009, paras 3 and 7"
+    }
+  ],
+  "missing_information": [
+    {
+      "key": "operative_policy",
+      "description": "Independent copy of the cited memorandum",
+      "blocking": true
+    },
+    {
+      "key": "authorization_record",
+      "description": "Complete referral and permission record",
+      "blocking": false
+    }
+  ],
+  "split": "development",
+  "synthetic": false,
+  "claims_reviewed": true
+}

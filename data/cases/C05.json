@@ -1,0 +1,81 @@
+{
+  "case_id": "C05",
+  "case_number": null,
+  "date": null,
+  "date_basis": null,
+  "authority": "CCPD official success story",
+  "program": "CGHS advances",
+  "program_family": "medical_reimbursement",
+  "category": "grouped_summary",
+  "device": "Cochlear implants",
+  "issue_type": "Initial non-sanction of advances",
+  "request": "Can applicants obtain an advance for procuring cochlear implants under the then-applicable guidelines?",
+  "positions": {
+    "position_a": "Advances or expenditure had initially not been sanctioned. The reasons are absent from the summary.",
+    "position_b": "The published summary indicates the department had guidelines for advances up to the applicable ceiling."
+  },
+  "documents": [
+    {
+      "id": "D0",
+      "title": "Annotated dataset summaries",
+      "url": "https://ccpd.nic.in/success-stories/",
+      "path": null,
+      "sha256": null
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "document_id": "D0",
+      "source_url": "https://ccpd.nic.in/success-stories/",
+      "source_path": null,
+      "page": null,
+      "paragraph": null,
+      "locator": "Medical Reimbursement for Cochlear Implants",
+      "kind": "summary",
+      "party": "respondent",
+      "text": "Advances or expenditure had initially not been sanctioned. The reasons are absent from the summary.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": null,
+      "claim": null
+    },
+    {
+      "id": "E2",
+      "document_id": "D0",
+      "source_url": "https://ccpd.nic.in/success-stories/",
+      "source_path": null,
+      "page": null,
+      "paragraph": null,
+      "locator": "Medical Reimbursement for Cochlear Implants",
+      "kind": "summary",
+      "party": "applicant",
+      "text": "The published summary indicates the department had guidelines for advances up to the applicable ceiling.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": null,
+      "claim": null
+    }
+  ],
+  "policy_refs": [
+    {
+      "id": "CGHS-CI-ADVANCE",
+      "title": "CGHS cochlear implant advance guidelines (version unknown)"
+    }
+  ],
+  "missing_information": [
+    {
+      "key": "original_decision",
+      "description": "Original decisions and initial denial reasons",
+      "blocking": true
+    },
+    {
+      "key": "operative_policy",
+      "description": "Case dates and versioned guidelines",
+      "blocking": true
+    }
+  ],
+  "split": "excluded",
+  "synthetic": false,
+  "claims_reviewed": true
+}

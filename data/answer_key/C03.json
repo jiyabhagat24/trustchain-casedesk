@@ -1,0 +1,19 @@
+{
+  "case_id": "C03",
+  "case_number": "CCPD-AD-0020/2026",
+  "published_disposition": "The Commissioner requested a progress report within seven days and asked CGHS to endeavor to complete a policy review within sixty days.",
+  "disposition_type": "policy_review_directed",
+  "normalized_label": null,
+  "label_status": "OUT_OF_SCOPE",
+  "verification": "source_verified",
+  "evaluation_eligible": true,
+  "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/09/202609081124219623.pdf",
+  "source_sha256": null,
+  "locator": "p. 2, directions i-iii",
+  "verified_quote": "The respondent shall endeavour to complete the review of the policy concerning cochlear implants",
+  "date": "2026-08-17",
+  "note": null,
+  "joint_case_numbers": [],
+  "implementation_outcome": null,
+  "synthetic": false
+}

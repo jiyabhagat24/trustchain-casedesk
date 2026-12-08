@@ -1,0 +1,349 @@
+{
+  "run_on": "2026-12-08",
+  "behaviour": {
+    "situations": 136,
+    "kinds": 19,
+    "correct": 136,
+    "unsafe_answers": 0,
+    "conflict_detection": 136,
+    "missing_information": 136,
+    "repeatable": 136,
+    "naive_correct": 5,
+    "naive_unsafe_answers": 131,
+    "groups": [
+      {
+        "group": "Everything proven",
+        "n": 4,
+        "correct": 4,
+        "naive_correct": 4
+      },
+      {
+        "group": "No rule on file",
+        "n": 4,
+        "correct": 4,
+        "naive_correct": 0
+      },
+      {
+        "group": "Rule not checked",
+        "n": 4,
+        "correct": 4,
+        "naive_correct": 0
+      },
+      {
+        "group": "Rule not yet in force",
+        "n": 4,
+        "correct": 4,
+        "naive_correct": 0
+      },
+      {
+        "group": "Rule expired",
+        "n": 4,
+        "correct": 4,
+        "naive_correct": 0
+      },
+      {
+        "group": "Case has no date",
+        "n": 4,
+        "correct": 4,
+        "naive_correct": 0
+      },
+      {
+        "group": "Required record missing",
+        "n": 4,
+        "correct": 4,
+        "naive_correct": 0
+      },
+      {
+        "group": "Facts proposed by AI, unchecked",
+        "n": 4,
+        "correct": 4,
+        "naive_correct": 0
+      },
+      {
+        "group": "Already authorised",
+        "n": 4,
+        "correct": 4,
+        "naive_correct": 0
+      },
+      {
+        "group": "A condition has no proof",
+        "n": 10,
+        "correct": 10,
+        "naive_correct": 0
+      },
+      {
+        "group": "Only the applicant says so",
+        "n": 10,
+        "correct": 10,
+        "naive_correct": 0
+      },
+      {
+        "group": "Only the department says so",
+        "n": 10,
+        "correct": 10,
+        "naive_correct": 0
+      },
+      {
+        "group": "Only a summary, no quote",
+        "n": 10,
+        "correct": 10,
+        "naive_correct": 0
+      },
+      {
+        "group": "Quote failed its check",
+        "n": 10,
+        "correct": 10,
+        "naive_correct": 0
+      },
+      {
+        "group": "Record shows condition not met",
+        "n": 10,
+        "correct": 10,
+        "naive_correct": 1
+      },
+      {
+        "group": "Not met, exception possible",
+        "n": 10,
+        "correct": 10,
+        "naive_correct": 0
+      },
+      {
+        "group": "Not met, ground stated, rule has no exception",
+        "n": 10,
+        "correct": 10,
+        "naive_correct": 0
+      },
+      {
+        "group": "Two sides disagree",
+        "n": 10,
+        "correct": 10,
+        "naive_correct": 0
+      },
+      {
+        "group": "Two rules contradict",
+        "n": 10,
+        "correct": 10,
+        "naive_correct": 0
+      }
+    ],
+    "failures": []
+  },
+  "safeguards": [
+    {
+      "name": "Track record counts earlier matching outcomes",
+      "passed": true
+    },
+    {
+      "name": "Repeated misses lower confidence on a later case",
+      "passed": true
+    },
+    {
+      "name": "What-if finds the record that would settle the case",
+      "passed": true
+    },
+    {
+      "name": "Untouched history passes the seal check",
+      "passed": true
+    },
+    {
+      "name": "An edited record is detected",
+      "passed": true
+    }
+  ],
+  "real_cases": [
+    {
+      "case_id": "C01",
+      "app": "CONSIDER_EXCEPTION",
+      "provisional": true,
+      "real": "UNMAPPED",
+      "status": "not_evaluable"
+    },
+    {
+      "case_id": "C02",
+      "app": "CONSIDER_EXCEPTION",
+      "provisional": true,
+      "real": "CONSIDER_EXCEPTION",
+      "status": "match"
+    },
+    {
+      "case_id": "C03",
+      "app": "CONSIDER_EXCEPTION",
+      "provisional": true,
+      "real": "OUT_OF_SCOPE",
+      "status": "not_evaluable"
+    },
+    {
+      "case_id": "C04",
+      "app": "APPROVE",
+      "provisional": true,
+      "real": "UNMAPPED",
+      "status": "not_evaluable"
+    },
+    {
+      "case_id": "C05",
+      "app": "NEEDS_HUMAN_REVIEW",
+      "provisional": true,
+      "real": "APPROVE",
+      "status": "not_evaluable"
+    },
+    {
+      "case_id": "CCPD-10711",
+      "app": "DENY",
+      "provisional": true,
+      "real": "DENY",
+      "status": "match"
+    },
+    {
+      "case_id": "CCPD-11068",
+      "app": "APPROVE",
+      "provisional": true,
+      "real": "APPROVE",
+      "status": "match"
+    },
+    {
+      "case_id": "CCPD-11439",
+      "app": "APPROVE",
+      "provisional": true,
+      "real": "APPROVE",
+      "status": "match"
+    },
+    {
+      "case_id": "G01",
+      "app": "NEEDS_HUMAN_REVIEW",
+      "provisional": true,
+      "real": "OUT_OF_SCOPE",
+      "status": "not_evaluable"
+    }
+  ],
+  "model": {
+    "trained_on": "2026-12-05",
+    "base_model": "law-ai/InLegalBERT (MIT)",
+    "data": "US external health-insurance appeals, Persius/imr-appeals (CC BY-SA 4.0)",
+    "train_n": 20000,
+    "test": {
+      "n": 2000,
+      "accuracy": 0.686,
+      "balanced_accuracy": 0.683,
+      "sure_n": 1085,
+      "sure_accuracy": 0.796
+    },
+    "always_guess_majority": 0.547,
+    "history": [
+      {
+        "cases_learned": 8000,
+        "n": 2000,
+        "accuracy": 0.673,
+        "balanced_accuracy": 0.668,
+        "sure_n": 786,
+        "sure_accuracy": 0.78
+      },
+      {
+        "cases_learned": 12000,
+        "n": 2000,
+        "accuracy": 0.685,
+        "balanced_accuracy": 0.677,
+        "sure_n": 938,
+        "sure_accuracy": 0.794
+      },
+      {
+        "cases_learned": 16000,
+        "n": 2000,
+        "accuracy": 0.684,
+        "balanced_accuracy": 0.68,
+        "sure_n": 1021,
+        "sure_accuracy": 0.791
+      },
+      {
+        "cases_learned": 20000,
+        "n": 2000,
+        "accuracy": 0.686,
+        "balanced_accuracy": 0.683,
+        "sure_n": 1085,
+        "sure_accuracy": 0.796
+      }
+    ]
+  },
+  "unused": {
+    "run_on": "2026-12-05",
+    "method": "bcfaf25f37f683ad",
+    "labelled": 12,
+    "run": 12,
+    "all": {
+      "right": 2,
+      "total": 12,
+      "score": 0.167,
+      "low": 0.047,
+      "high": 0.448
+    },
+    "answered": {
+      "right": 2,
+      "total": 11,
+      "score": 0.182,
+      "low": 0.051,
+      "high": 0.477
+    },
+    "always_guess_common": 0.417,
+    "rows": {
+      "H-10074": {
+        "answer": "APPROVE",
+        "rule": "P-UNOPPOSED",
+        "real": "DENY"
+      },
+      "H-10138": {
+        "answer": "CONSIDER_EXCEPTION",
+        "rule": "P-EXCEPTION",
+        "real": "APPROVE"
+      },
+      "H-10793": {
+        "answer": "APPROVE",
+        "rule": "P-UNOPPOSED",
+        "real": "DENY"
+      },
+      "H-10853": {
+        "answer": "APPROVE",
+        "rule": "P-UNOPPOSED",
+        "real": "APPROVE"
+      },
+      "H-11009": {
+        "answer": "APPROVE",
+        "rule": "P-UNOPPOSED",
+        "real": "DENY"
+      },
+      "H-11144": {
+        "answer": "DENY",
+        "rule": "P-RESTRICTION",
+        "real": "CONSIDER_EXCEPTION"
+      },
+      "H-11386": {
+        "answer": "APPROVE",
+        "rule": "P-AUTHORIZED",
+        "real": "APPROVE"
+      },
+      "H-11652": {
+        "answer": "APPROVE",
+        "rule": "P-UNOPPOSED",
+        "real": "DENY"
+      },
+      "H-11821": {
+        "answer": "NEEDS_HUMAN_REVIEW",
+        "rule": "P-NONE",
+        "real": "APPROVE"
+      },
+      "H-11985": {
+        "answer": "DENY",
+        "rule": "P-RESTRICTION",
+        "real": "APPROVE"
+      },
+      "H-9355": {
+        "answer": "DENY",
+        "rule": "P-RESTRICTION",
+        "real": "CONSIDER_EXCEPTION"
+      },
+      "H-9905": {
+        "answer": "APPROVE",
+        "rule": "P-UNOPPOSED",
+        "real": "CONSIDER_EXCEPTION"
+      }
+    }
+  }
+}

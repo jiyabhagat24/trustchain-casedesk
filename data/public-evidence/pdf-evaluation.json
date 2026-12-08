@@ -1,0 +1,163 @@
+{
+  "model": "qwen3:4b",
+  "parser": "pdf-text-or-docling-2",
+  "prompt_version": "local-6",
+  "scope": "Selected pre-decision pages from public documents. Citation verification checks text on the stated page. This run does not score case outcomes.",
+  "runs": [
+    {
+      "case_id": "CCPD-AD-0143",
+      "role": "development",
+      "pages": [
+        1,
+        2
+      ],
+      "sha256": "deae3dcf48c0417eb5ab8c9b0050c6a78bfc7f0412ad1ffac3a0468bb745186e",
+      "previous_text_fragments": 3929,
+      "previous_facts_returned": 0,
+      "current_text_lines": 78,
+      "expected": [
+        {
+          "field": "prescription",
+          "value": "yes",
+          "page": 2
+        }
+      ],
+      "returned": [
+        {
+          "field": "prescription",
+          "value": "yes",
+          "page": 2,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "case_id": "PATNA-15943",
+      "role": "held-out",
+      "pages": [
+        2
+      ],
+      "sha256": "7f86b260693882e162376bc707d5a9bacb4fea55dc60c18e2a4feea477dfd255",
+      "current_text_lines": 24,
+      "expected": [
+        {
+          "field": "invoice_amount",
+          "value": "696594",
+          "page": 2
+        },
+        {
+          "field": "prescription",
+          "value": "yes",
+          "page": 2
+        }
+      ],
+      "returned": [
+        {
+          "field": "invoice_amount",
+          "value": "696594",
+          "page": 2,
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "dec_06_local_validation": {
+    "scope": "Known public cases used for regression checks. Keep these results separate from held-out accuracy.",
+    "primary_model": "qwen3:4b",
+    "second_reader": "gemma4:e4b",
+    "extraction": [
+      {
+        "case_id": "CCPD-13498-1024-2022",
+        "pages": [2, 3],
+        "stop_before": "During the hearing held on 18.12.2023",
+        "expected_facts": 1,
+        "expected_facts_cited": 1,
+        "verified_fields": ["requested_device"],
+        "second_reader_called": false
+      },
+      {
+        "case_id": "CCPD-AD-0143",
+        "pages": [1, 2],
+        "expected_facts": 4,
+        "expected_facts_cited": 4,
+        "verified_fields": ["prescription", "requested_amount", "requested_device", "existing_device_problem"],
+        "previous_run_expected_facts_cited": 0,
+        "extraction_seconds": 73.9,
+        "second_reader_called": false
+      }
+    ],
+    "windows_ocr_two_page_sample": {
+      "case_id": "CCPD-AD-0143",
+      "matching_lines_each_run": 79,
+      "default_png_seconds": [6.65, 1.01],
+      "lower_compression_png_seconds": [1.42, 1.1],
+      "note": "Cold startup varied. The sample does not demonstrate a warm speedup."
+    },
+    "outcome_prediction_replay": {
+      "case_ids": ["C02", "CCPD-10711", "CCPD-11068", "CCPD-11439"],
+      "local_model_calls": 1,
+      "abstentions_for_missing_applicable_policy": 3,
+      "referred_for_review": 4,
+      "firm_predictions": 0
+    }
+  },
+  "regression_runs": [
+    {
+      "case_id": "PATNA-15943",
+      "role": "rerun after fixing the missed recommendation, not a new holdout",
+      "prompt_version": "local-7",
+      "pages": [
+        2
+      ],
+      "expected_fields": 2,
+      "returned": [
+        {
+          "field": "invoice_amount",
+          "value": "696594",
+          "page": 2,
+          "verified": true
+        },
+        {
+          "field": "prescription",
+          "value": "yes",
+          "page": 2,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "case_id": "DELHI-MAT-185-2025",
+      "role": "new evidence-only test on local-7, regression rerun on local-8",
+      "source_url": "https://pub-cc8438e664ef4d32a54c800c7c408282.r2.dev/07950778-988e-4c1d-b683-abf2a8065543.pdf",
+      "sha256": "59bc02c1a2f794a72eeceef3c0e1b099ffd15a296c6c99874cb29e4cdc6da91a",
+      "pages": [
+        6
+      ],
+      "stop_before": "On 21.04.2025",
+      "expected": [
+        {
+          "field": "prescription",
+          "value": "yes",
+          "page": 6
+        }
+      ],
+      "local-7_extra": [
+        {
+          "field": "invoice_amount",
+          "value": "386610",
+          "page": 6,
+          "verified": true,
+          "error": "catalog rate was extracted as actual spending"
+        }
+      ],
+      "local-8_returned": [
+        {
+          "field": "prescription",
+          "value": "yes",
+          "page": 6,
+          "verified": true
+        }
+      ]
+    }
+  ]
+}

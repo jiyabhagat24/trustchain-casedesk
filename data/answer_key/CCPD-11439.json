@@ -1,0 +1,19 @@
+{
+  "case_id": "CCPD-11439",
+  "case_number": "11439/1141/2019",
+  "published_disposition": "The Commissioner concluded the items were part of the wheelchair and recommended the airline treat them so. A higher weight limit was only suggested for consideration.",
+  "disposition_type": "relief_recommended",
+  "normalized_label": "APPROVE",
+  "label_status": "MAPPED",
+  "verification": "source_verified",
+  "evaluation_eligible": true,
+  "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/20240808695267062.pdf",
+  "source_sha256": "b8242ae66198a242873f947c1a245b7db49832a941785e36720480c014045a4b",
+  "locator": "compilation PDF pages 145-147, paras. 5-9",
+  "verified_quote": "Hence this court recommends that the Respondent No.1 shall consider collapsible chair commode and accompanying pot as part of wheel chair",
+  "date": "2020-09-28",
+  "note": "Not a money claim: airline baggage. Mapped to APPROVE for the complaint about the items; the separate request for a higher weight limit only got a suggestion. Mapping done by the assistant.",
+  "joint_case_numbers": [],
+  "implementation_outcome": null,
+  "synthetic": false
+}

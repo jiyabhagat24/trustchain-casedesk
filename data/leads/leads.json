@@ -1,0 +1,392 @@
+[
+  {
+    "lead_id": "L01",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label",
+      "duplicate_of_case_record"
+    ],
+    "linked_case_ids": [
+      "C01"
+    ],
+    "row": {
+      "Case no.": "301/1093/2018 & 488/1093/2018",
+      "Year": "2019",
+      "Authority": "Delhi State Commissioner",
+      "Topic": "Assistive device (ADIP)",
+      "What happened": "Person with 65% locomotor disability got poor-quality callipers under ADIP and wanted an imported one; Delhi had no scheme for motorised tricycles.",
+      "Rule / position A": "ADIP scheme: max Rs 10,000 per device, so the institute refused the imported device.",
+      "Conflicting rule / position B": "RPwD Act s.24(3)(f) and s.41(2): govt must provide aids and personal mobility at affordable cost.",
+      "Decision": "Recommended Delhi frame its own aids scheme (incl. motorised vehicles) and pilot it this year.",
+      "Final outcome known?": "No - action-taken report was due in 3 months; not public",
+      "Source": "Order PDF"
+    }
+  },
+  {
+    "lead_id": "L02",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label",
+      "duplicate_of_case_record",
+      "outdated_status_later_order_16_10_2025"
+    ],
+    "linked_case_ids": [
+      "G01"
+    ],
+    "row": {
+      "Case no.": "15001/1101/2023",
+      "Year": "2024",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "Assistive device procurement",
+      "What happened": "Assistive devices missing on the govt purchase portal GeM; cochlear implants listed without enough caution.",
+      "Rule / position A": "GeM: filters are basic and the buying office defines the scope.",
+      "Conflicting rule / position B": "CCPD + DoPT memo (02.02.2024) on assistive devices: accessibility should be built in.",
+      "Decision": "NIC added as party; joint meeting of ALIMCO, IITs, GeM and ICMR ordered.",
+      "Final outcome known?": "No - case was ongoing",
+      "Source": "Order PDF"
+    }
+  },
+  {
+    "lead_id": "L03",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label",
+      "incomplete_case_id"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "(not given)",
+      "Year": "c. 2023",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "Hearing aids",
+      "What happened": "Hearing aids being sold online and off the shelf without testing.",
+      "Rule / position A": "E-commerce sellers: sell hearing aids directly.",
+      "Conflicting rule / position B": "CCPD: user must be tested and get a prescription first.",
+      "Decision": "Banned online and over-the-counter sale of hearing aids.",
+      "Final outcome known?": "No",
+      "Source": "News report"
+    }
+  },
+  {
+    "lead_id": "L04",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "12363/1021/2020",
+      "Year": "2021",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "Reimbursement limit (prosthetic)",
+      "What happened": "SBI employee refused a prosthetic leg because of the bank's reimbursement ceiling.",
+      "Rule / position A": "SBI policy: reimbursement ceiling.",
+      "Conflicting rule / position B": "RPwD Act s.38, s.75.",
+      "Decision": "Recommended amending any policy that holds back persons with disabilities.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L05",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "CD-07/22",
+      "Year": "2022",
+      "Authority": "Haryana State Commissioner",
+      "Topic": "Disability % threshold",
+      "What happened": "Employee with 40% hearing disability denied conveyance allowance.",
+      "Rule / position A": "Department rule: allowance only for 60%+ disability.",
+      "Conflicting rule / position B": "RPwD Act ss.2(h), 24: benchmark disability is 40%.",
+      "Decision": "No threshold-based discrimination; benefits go to all benchmark disabilities with income below Rs 2 lakh/year.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L06",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "CD-365/22",
+      "Year": "2022",
+      "Authority": "Haryana State Commissioner",
+      "Topic": "Certificate renewal",
+      "What happened": "Allowance stopped and recovered when certificate (70%, later 45%) was not renewed within 5 years.",
+      "Rule / position A": "Department: certificate must be renewed every 5 years.",
+      "Conflicting rule / position B": "Person still had a benchmark disability.",
+      "Decision": "Recovery illegal; refund plus Rs 5,000 compensation.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L07",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "9670/1121/2018",
+      "Year": "2020",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "Disability certificate",
+      "What happened": "Delhi hospital did not issue a certificate for about 1.5 years.",
+      "Rule / position A": "Hospital: delayed without reasons.",
+      "Conflicting rule / position B": "RPwD Rules 17A, 18: issue within 1 month or give reasons.",
+      "Decision": "Hospital directed to set up a medical board and issue the certificate.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L08",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label",
+      "incomplete_case_id"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "11369/1023/201x",
+      "Year": "2020",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "Certificate validity",
+      "What happened": "Armed forces refused a District Medical Board certificate and ordered re-examination.",
+      "Rule / position A": "Armed forces: own re-examination.",
+      "Conflicting rule / position B": "RPwD Act ss.17-20: validity of certificates.",
+      "Decision": "Recommended reassessment at a third medical board.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L09",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "12603/1023/2021",
+      "Year": "2021",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "Certificate validity",
+      "What happened": "Employer tried to invalidate a 60% certificate after its own exam found no disability.",
+      "Rule / position A": "Employer's medical exam.",
+      "Conflicting rule / position B": "Disability certificate; RPwD Act s.20.",
+      "Decision": "Certificate was not a false statement; read liberally.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L10",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "12562/1023/2021",
+      "Year": "2021",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "Certificate timing (family pension)",
+      "What happened": "Certificate for disabled child obtained after the parent's death.",
+      "Rule / position A": "CCS (Pension) Rules 1972, Rule 54.",
+      "Conflicting rule / position B": "RPwD Act s.24.",
+      "Decision": "Later certificate can support benefits if the child was disabled at the parent's death.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L11",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "SM-20/22 & 296/22",
+      "Year": "2022",
+      "Authority": "Haryana State Commissioner",
+      "Topic": "Certificate timing (family pension)",
+      "What happened": "Certificate obtained only after the mother's death.",
+      "Rule / position A": "HCS (Pension) Rules 2016, Rule 63.",
+      "Conflicting rule / position B": "RPwD Act s.24.",
+      "Decision": "Family pension with arrears ordered.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L12",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "13106/1031/2022",
+      "Year": "2023",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "UDID re-assessment",
+      "What happened": "Person with permanent UDID card made to get assessed again and travel.",
+      "Rule / position A": "DGHS / NMC: separate assessments required.",
+      "Conflicting rule / position B": "Permanent UDID card already issued.",
+      "Decision": "Not discrimination by itself; recommended more evaluation centres.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L13",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "Madavan R vs DEPwD",
+      "Year": "2021",
+      "Authority": "Central Information Commission",
+      "Topic": "UDID % error",
+      "What happened": "UDID record showed 8% hearing disability; district hospital certificate said 80%.",
+      "Rule / position A": "UDID record: 8%.",
+      "Conflicting rule / position B": "District hospital certificate: 80%.",
+      "Decision": "CIC: correcting the card is not possible through RTI.",
+      "Final outcome known?": "No",
+      "Source": "Indian Kanoon"
+    }
+  },
+  {
+    "lead_id": "L14",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "13103/1092/2022",
+      "Year": "2022",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "Scheme eligibility (insurance)",
+      "What happened": "Person with 60% disability claimed under PMSBY accident insurance.",
+      "Rule / position A": "PMSBY: pays only for total disablement.",
+      "Conflicting rule / position B": "RPwD Act s.24.",
+      "Decision": "No discrimination found; insurers told to explain terms before sale.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L15",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "12149/1141/2020",
+      "Year": "2020",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "Concession eligibility",
+      "What happened": "GST concession on vehicles only for orthopaedic disability; complainant had 50% visual disability.",
+      "Rule / position A": "Concession rules: orthopaedic only.",
+      "Conflicting rule / position B": "RPwD Act s.41.",
+      "Decision": "Recommended extending GST, road tax and toll concessions to all persons with disabilities.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L16",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "123/2141/2016/MC",
+      "Year": "2020",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "Concession (hearing disability)",
+      "What happened": "Railways fined a person with hearing disability who held a valid concession certificate.",
+      "Rule / position A": "Railways concession policy.",
+      "Conflicting rule / position B": "RPwD Act s.20; DEPwD certification guidelines.",
+      "Decision": "Fine held invalid; Railways to revise concession policy.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L17",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "13746/1041/2022",
+      "Year": "2023",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "Assistive device in exam",
+      "What happened": "Candidate with 90% multiple disabilities wanted a screen magnifier in an online exam.",
+      "Rule / position A": "Exam rules / cheating risk.",
+      "Conflicting rule / position B": "RPwD Act ss.3, 20(2).",
+      "Decision": "Respondent to check the device for cheating risk and test its own magnifier.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L18",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "CD-462/21",
+      "Year": "2021",
+      "Authority": "Haryana State Commissioner",
+      "Topic": "Assistive device in exam",
+      "What happened": "Candidate with 40% visual disability denied a magnifying glass at the HCS exam.",
+      "Rule / position A": "Exam centre denied it.",
+      "Conflicting rule / position B": "RPwD Act s.38.",
+      "Decision": "Magnifier gives no undue advantage; policy on such requests directed.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  },
+  {
+    "lead_id": "L19",
+    "verification_status": "unverified_lead",
+    "flags": [
+      "generic_source_label",
+      "incomplete_case_id"
+    ],
+    "linked_case_ids": [],
+    "row": {
+      "Case no.": "11616/1040/201x",
+      "Year": "2020",
+      "Authority": "Chief Commissioner (CCPD)",
+      "Topic": "Assistive device in exam",
+      "What happened": "Candidate with 50% visual disability barred from wearing prescribed special spectacles.",
+      "Rule / position A": "Exam authority rule.",
+      "Conflicting rule / position B": "RPwD Act ss.16, 17.",
+      "Decision": "Refusal improper; officials to be sensitised.",
+      "Final outcome known?": "No",
+      "Source": "Pathways to Access"
+    }
+  }
+]

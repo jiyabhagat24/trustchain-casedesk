@@ -1,0 +1,19 @@
+{
+  "case_id": "CCPD-10711",
+  "case_number": "10711/1024/2018",
+  "published_disposition": "The Commissioner found no disability discrimination and ordered no further payment; the department was only asked to explain the restriction in writing.",
+  "disposition_type": "restriction_not_disturbed",
+  "normalized_label": "DENY",
+  "label_status": "MAPPED",
+  "verification": "source_verified",
+  "evaluation_eligible": true,
+  "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/20240808695267062.pdf",
+  "source_sha256": "b8242ae66198a242873f947c1a245b7db49832a941785e36720480c014045a4b",
+  "locator": "compilation PDF page 39, paras. 4-5",
+  "verified_quote": "This Court observes that this is an administrative matter and there is no discrimination caused to the complainant on grounds of disability.",
+  "date": "2020-09-10",
+  "note": "Hospital bills, not a device. The order never says 'refused'; label chosen by the assistant before the app was run on the case.",
+  "joint_case_numbers": [],
+  "implementation_outcome": null,
+  "synthetic": false
+}

@@ -1,0 +1,11 @@
+{
+  "case_id": "TEST-F03",
+  "published_disposition": "SYNTHETIC TEST reference for TEST-F03.",
+  "disposition_type": "synthetic",
+  "normalized_label": "APPROVE",
+  "label_status": "MAPPED",
+  "verification": "synthetic",
+  "evaluation_eligible": true,
+  "locator": "synthetic fixture",
+  "synthetic": true
+}

@@ -1,0 +1,128 @@
+{
+  "case_id": "G01",
+  "case_number": "15001/1101/2023",
+  "date": "2025-01-08",
+  "date_basis": "Hearing-II, the latest earlier proceeding used as input",
+  "authority": "Chief Commissioner for Persons with Disabilities",
+  "program": "Government e-Marketplace (GeM) procurement",
+  "program_family": "procurement",
+  "category": "procurement",
+  "device": "Assistive devices including cochlear implants",
+  "issue_type": "Availability and accessibility of assistive devices on the procurement portal",
+  "request": "What should happen about the availability and accessibility of assistive devices on GeM?",
+  "positions": {
+    "position_a": "GeM said procurement through GeM is mandatory only for listed items and reported category additions.",
+    "position_b": "The suo motu proceeding concerned non-availability of accessible products for persons with disabilities on GeM."
+  },
+  "documents": [
+    {
+      "id": "D0",
+      "title": "Annotated dataset summaries",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2025/10/2025102243312271.pdf",
+      "path": null,
+      "sha256": null
+    },
+    {
+      "id": "D1",
+      "title": "CCPD order file, case 15001/1101/2023 (earlier-proceedings sections only)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2025/10/2025102243312271.pdf",
+      "path": null,
+      "sha256": "168ace15944b753a43e0aae0fc7efe440cb9454dff35d1d04e9f2b7b13c7c97c"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "document_id": "D0",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2025/10/2025102243312271.pdf",
+      "source_path": null,
+      "page": null,
+      "paragraph": null,
+      "locator": "pp. 2-3, sections 2.1 and 4.1-4.2 (earlier proceedings as recounted)",
+      "kind": "summary",
+      "party": "respondent",
+      "text": "GeM said procurement through GeM is mandatory only for listed items and reported category additions.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": null,
+      "claim": null
+    },
+    {
+      "id": "E2",
+      "document_id": "D0",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2025/10/2025102243312271.pdf",
+      "source_path": null,
+      "page": null,
+      "paragraph": null,
+      "locator": "pp. 2-3, sections 2.1 and 4.1-4.2 (earlier proceedings as recounted)",
+      "kind": "summary",
+      "party": "record",
+      "text": "The suo motu proceeding concerned non-availability of accessible products for persons with disabilities on GeM.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": null,
+      "claim": null
+    },
+    {
+      "id": "E3",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2025/10/2025102243312271.pdf",
+      "source_path": null,
+      "page": 2,
+      "paragraph": "2.1",
+      "locator": "p. 2, para. 2.1",
+      "kind": "verified_quote",
+      "party": "respondent",
+      "text": "the GeM stated that procurement is mandatory on GeM only for items listed there; where categories do not exist, Ministries may procure independently or request the creation of new categories.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "copied from PDF text layer, 2026-12-03",
+      "claim": {
+        "type": "fact",
+        "topic": "procurement_route",
+        "value": "independent_allowed"
+      }
+    },
+    {
+      "id": "E4",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2025/10/2025102243312271.pdf",
+      "source_path": null,
+      "page": 2,
+      "paragraph": "4.1",
+      "locator": "p. 2, para. 4.1",
+      "kind": "verified_quote",
+      "party": "record",
+      "text": "This Court recorded systemic issues: limited range of assistive products, inaccessible",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "copied from PDF text layer, 2026-12-03",
+      "claim": {
+        "type": "fact",
+        "topic": "portal_accessibility",
+        "value": "issues_recorded"
+      }
+    }
+  ],
+  "policy_refs": [
+    {
+      "id": "GFR-2017-RULE-149",
+      "title": "General Financial Rules 2017, Rule 149"
+    }
+  ],
+  "missing_information": [
+    {
+      "key": "authorization_record",
+      "description": "Original records of proceedings dated 28.08.2024 and 06.03.2025",
+      "blocking": false
+    },
+    {
+      "key": "assessment",
+      "description": "Cochlear implant transaction data",
+      "blocking": false
+    }
+  ],
+  "split": "blind",
+  "synthetic": false,
+  "claims_reviewed": true
+}

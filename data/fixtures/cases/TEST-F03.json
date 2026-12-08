@@ -1,0 +1,48 @@
+{
+  "case_id": "TEST-F03",
+  "date": "2025-01-15",
+  "authority": "SYNTHETIC TEST",
+  "program": "SYNTHETIC TEST",
+  "program_family": "synthetic_other",
+  "category": "synthetic",
+  "device": "Test device",
+  "issue_type": "SYNTHETIC: unrelated control case",
+  "request": "SYNTHETIC TEST TEST-F03: should the test claim be paid?",
+  "positions": {
+    "position_a": "SYNTHETIC: the office says a referral record is still being located.",
+    "position_b": "SYNTHETIC: the applicant says the claim is complete."
+  },
+  "documents": [
+    {
+      "id": "D1",
+      "title": "SYNTHETIC TEST register TEST-F03"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "document_id": "D1",
+      "page": 1,
+      "paragraph": "1",
+      "locator": "p. 1, para. 1",
+      "kind": "verified_quote",
+      "party": "record",
+      "text": "SYNTHETIC TEST: the register for fixture TEST-F03 shows a valid prescription.",
+      "verification": "synthetic",
+      "claim": {
+        "type": "condition",
+        "topic": "prescription",
+        "value": "valid"
+      }
+    }
+  ],
+  "policy_refs": [
+    {
+      "id": "SYN-POLICY",
+      "title": "SYNTHETIC TEST policy"
+    }
+  ],
+  "missing_information": [],
+  "split": "test",
+  "synthetic": true
+}

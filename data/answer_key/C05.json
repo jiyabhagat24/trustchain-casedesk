@@ -1,0 +1,24 @@
+{
+  "case_id": "C05",
+  "case_number": null,
+  "published_disposition": "The CCPD reports that five complainants were sanctioned advances up to INR 480,000 or actual cost, whichever was lower.",
+  "disposition_type": "advances_sanctioned",
+  "normalized_label": "APPROVE",
+  "label_status": "MAPPED",
+  "verification": "summary_only",
+  "evaluation_eligible": false,
+  "source_url": "https://ccpd.nic.in/success-stories/",
+  "source_sha256": null,
+  "locator": "Medical Reimbursement for Cochlear Implants",
+  "verified_quote": null,
+  "date": null,
+  "note": "Grouped success-story summary; original orders not located. Not usable for evaluation or learning.",
+  "joint_case_numbers": [],
+  "implementation_outcome": {
+    "status": "advances_sanctioned_reported",
+    "detail": "Advances reported sanctioned up to INR 480,000 or actual cost, whichever was lower.",
+    "payment_confirmed": null,
+    "device_delivered": null
+  },
+  "synthetic": false
+}

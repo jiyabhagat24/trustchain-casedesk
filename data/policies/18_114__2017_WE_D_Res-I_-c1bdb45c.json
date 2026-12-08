@@ -1,0 +1,17 @@
+{
+  "id": "18(114)/2017/WE/D(Res-I)",
+  "title": "Ministry of Defence letter dated 18.09.2019: home medical equipment for ex-servicemen (ECHS)",
+  "version": "18(114)/2017/WE/D(Res-I)",
+  "effective_from": "2019-09-18",
+  "effective_to": null,
+  "verification": "verified",
+  "source": "https://desw.gov.in/sites/default/files/WE--18.09.2019.pdf (found by web search; page images read by the AI at the user's request on 2026-12-04; later changes not checked); conditions set 2026-12-05, based on: Para 2, new para 9(g)(i)-(ii): equipment is for use recommended by a Service or Government hospital specialist (pages 1-2). Committee sanction applies only to equipment without CGHS rates, so it is not listed. Drafted by the AI from the document on 2026-12-05, please confirm.",
+  "allows_exception": false,
+  "conditions": [
+    {
+      "topic": "prescription",
+      "required_value": "yes"
+    }
+  ],
+  "synthetic": false
+}

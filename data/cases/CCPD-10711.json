@@ -1,0 +1,198 @@
+{
+  "case_id": "CCPD-10711",
+  "case_number": "10711/1024/2018",
+  "date": "2020-09-10",
+  "date_basis": null,
+  "authority": "Chief Commissioner for Persons with Disabilities",
+  "program": null,
+  "program_family": "medical_reimbursement",
+  "category": "ingested_pdf",
+  "device": null,
+  "issue_type": null,
+  "request": "Reimbursement of the denied medical claim for the period 10.05.2018 to 29.05.2018, including the full amount without deductions.",
+  "positions": {
+    "position_a": "The respondent contends that the claim is rejected due to lack of certified treatment records, the applicant's unauthorized leave, and that reimbursement is limited to CGHS rates with only 50% payable for minor procedures as per MH&FW OM dated 31.05.2017.",
+    "position_b": "The applicant seeks full reimbursement of his medical expenses incurred from 10.05.2018 to 29.05.2018, contesting the deductions and the rejection on technical grounds."
+  },
+  "documents": [
+    {
+      "id": "D1",
+      "title": "ccpd-10711-before-result.pdf",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/20240808695267062.pdf",
+      "path": "data/documents/d8c203f89758cbe2e666f95df35cf0be0832084821193700c3ee12c0a6b96e91.pdf",
+      "sha256": "d8c203f89758cbe2e666f95df35cf0be0832084821193700c3ee12c0a6b96e91"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/d8c203f89758cbe2e666f95df35cf0be0832084821193700c3ee12c0a6b96e91.pdf",
+      "page": 1,
+      "paragraph": null,
+      "locator": "p. 1",
+      "kind": "unverified_quote",
+      "party": "applicant",
+      "text": "The complainant, a person with 80% locomotor disability, had filed a complaint regarding denial of reimbursement of medical claims for the period 10.05.2018 to 29.05.2018",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "FAILED: not found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "disability_and_claim_period",
+        "value": "80% locomotor disability; claim period 10.05.2018-29.05.2018"
+      }
+    },
+    {
+      "id": "E2",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/d8c203f89758cbe2e666f95df35cf0be0832084821193700c3ee12c0a6b96e91.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "verified_quote",
+      "party": "respondent",
+      "text": "the claim was again rejected on technical ground that \"before any medical claim is honoured the authorities are bound to ensure as to whether the claimant had actually taken treatment and the factum of treatment is supported by records duly certified by Doctors/Hospital concerned.\"",
+      "bbox": [
+        0.18529003345838155,
+        0.07457463334835936,
+        0.9103798268089158,
+        0.354481181524909
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "restriction_cited",
+        "topic": "rejection_reason",
+        "value": "claim rejected pending certified treatment records"
+      }
+    },
+    {
+      "id": "E3",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/d8c203f89758cbe2e666f95df35cf0be0832084821193700c3ee12c0a6b96e91.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "verified_quote",
+      "party": "respondent",
+      "text": "the complainant/employee had left the duty station without permission of competent authority and he had requested for leave from 02.05.2018 to 04.05.2018 on telephone and it was also informed that the address during that leave period would be at Nangloi-Delhi.",
+      "bbox": [
+        0.17953027320164505,
+        0.37395686503202674,
+        0.9078199461796803,
+        0.8581318072869638
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "unauthorized_leave",
+        "value": "leave taken without permission, 02.05.2018-04.05.2018"
+      }
+    },
+    {
+      "id": "E4",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/d8c203f89758cbe2e666f95df35cf0be0832084821193700c3ee12c0a6b96e91.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "unverified_quote",
+      "party": "respondent",
+      "text": "as per MH&FW OM dated 31.05.2017, if one or more minor procedure form part of a major treatment procedure then only 50% charges for minor procedure.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "FAILED: not found on cited page",
+      "claim": {
+        "type": "condition",
+        "topic": "minor_procedure_policy",
+        "value": "50% charge applicable for minor procedures within a major treatment"
+      }
+    },
+    {
+      "id": "E5",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/d8c203f89758cbe2e666f95df35cf0be0832084821193700c3ee12c0a6b96e91.pdf",
+      "page": 3,
+      "paragraph": null,
+      "locator": "p. 3",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "the complainant in his rejoinder dated 08.03.2020 submitted that an amount of Rs.97,901/- was deducted from the total medical claim clubbing the whole treatment w.e.f. 26.05.2018 to 29.05.2018 in a surgery package.",
+      "bbox": [
+        0.1820116487455197,
+        0.17583879859328963,
+        0.9106182795698924,
+        0.5140512625542566
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "deduction_and_clubbing",
+        "value": "Rs.97,901 deducted; surgeries clubbed with other treatments"
+      }
+    },
+    {
+      "id": "E6",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/d8c203f89758cbe2e666f95df35cf0be0832084821193700c3ee12c0a6b96e91.pdf",
+      "page": 3,
+      "paragraph": null,
+      "locator": "p. 3",
+      "kind": "verified_quote",
+      "party": "respondent",
+      "text": "reimbursement was made at CGHS rate.",
+      "bbox": [
+        0.18649193548387094,
+        0.0780185660425181,
+        0.908378136200717,
+        0.15445299876437601
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "condition",
+        "topic": "reimbursement_rate",
+        "value": "Payments to be made at CGHS rates as per prevailing orders"
+      }
+    }
+  ],
+  "policy_refs": [
+    {
+      "id": "MHFW-OM-31122017",
+      "title": "MH&FW Office Manual dated 31.05.2017 on charges for minor procedures within major treatment"
+    },
+    {
+      "id": "CGHS-Rate-Order",
+      "title": "Government order prescribing reimbursement at CGHS rates"
+    }
+  ],
+  "missing_information": [
+    {
+      "key": "authorization_record",
+      "description": "Certified treatment records from the treating doctor/hospital as required by the respondent.",
+      "blocking": true
+    },
+    {
+      "key": "operative_policy",
+      "description": "Clarification on which procedures are classified as major or minor under the MH&FW OM 31.05.2017.",
+      "blocking": true
+    },
+    {
+      "key": "unclassified",
+      "description": "Model flagged a possible conflict on minor_procedure_policy: Dispute over the applicability of MH&FW OM 31.05.2017 regarding 50% charge for minor procedures versus applicant's claim that deductions were improper.",
+      "blocking": false
+    }
+  ],
+  "split": "test",
+  "synthetic": false,
+  "claims_reviewed": false
+}

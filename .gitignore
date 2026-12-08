@@ -1,0 +1,17 @@
+.venv/
+.env
+.tmp/
+.pipcache*/
+.hf/
+__pycache__/
+.pytest_cache/
+data/app.db
+data/app.db.seal
+data/documents/*.pdf
+web/node_modules/
+web/.next/
+dataset.zip
+deploy/space/
+.ollama/
+data/rules/*.pdf
+data/ccpd/

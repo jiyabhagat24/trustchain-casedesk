@@ -1,0 +1,323 @@
+{
+  "case_id": "CCPD-11068",
+  "case_number": "11068/1101/2019",
+  "date": "2020-10-13",
+  "date_basis": null,
+  "authority": "Chief Commissioner for Persons with Disabilities",
+  "program": null,
+  "program_family": "disability_complaint",
+  "category": "ingested_pdf",
+  "device": null,
+  "issue_type": null,
+  "request": "Provision of guaranteed institutional transport support for official duties for the complainant who has a locomotor disability, including wheelchair‑accessible vehicle or driver assistance.",
+  "positions": {
+    "position_a": "The respondent proposes two alternatives: (1) allow the applicant to use his own modified car with his own driver and claim reimbursement up to Rs.24 per kilometre; (2) use the Mobility India wheelchair‑accessible taxi service with reimbursement up to Rs.24 per kilometre.",
+    "position_b": "The applicant seeks secured transportation support equivalent to that provided to other faculty, requiring a wheelchair‑accessible institutional vehicle or reliable driver service."
+  },
+  "documents": [
+    {
+      "id": "D1",
+      "title": "ccpd-11068-before-result.pdf",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408081873939812.pdf",
+      "path": "data/documents/f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5.pdf",
+      "sha256": "f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5.pdf",
+      "page": 1,
+      "paragraph": null,
+      "locator": "p. 1",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "The complainant, a person with 85% Locomotor Disability (completely dependent on electric wheelchair)",
+      "bbox": [
+        0.20435510887772193,
+        0.6537180910099889,
+        0.9262981574539364,
+        0.9001109877913429
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "disability_status",
+        "value": "85% locomotor disability, completely dependent on electric wheelchair"
+      }
+    },
+    {
+      "id": "E2",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5.pdf",
+      "page": 1,
+      "paragraph": null,
+      "locator": "p. 1",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "He submitted that his institute has five vehicles - Innova, Sumo, Omni, Indigo and a Swaraj Mazda. None of the vehicles is wheelchair accessible.",
+      "bbox": [
+        0.20435510887772193,
+        0.6537180910099889,
+        0.9262981574539364,
+        0.9001109877913429
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "vehicle_accessibility",
+        "value": "None of the institute's five vehicles are wheelchair accessible"
+      }
+    },
+    {
+      "id": "E3",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5.pdf",
+      "page": 1,
+      "paragraph": null,
+      "locator": "p. 1",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "He has his personal vehicle which has been made wheelchair accessible. But even for attending official events he was never given a driver to drive him in his modified vehicle",
+      "bbox": [
+        0.20435510887772193,
+        0.6537180910099889,
+        0.9262981574539364,
+        0.9001109877913429
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "driver_provision",
+        "value": "No driver was provided for his accessible vehicle for official events"
+      }
+    },
+    {
+      "id": "E4",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "It happened in the past that he missed official engagements due to non-availability of driver to drive his vehicle",
+      "bbox": [
+        0.18338907469342253,
+        0.07695153533111362,
+        0.9057971014492755,
+        0.4668886422493526
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "missed_engagements",
+        "value": "Missed official engagements because no driver was available"
+      }
+    },
+    {
+      "id": "E5",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "He was assured multiple times that when the institute would procure new vehicles for the Bangalore Centre, efforts would be made to procure a vehicle which could be made wheelchair accessible.",
+      "bbox": [
+        0.18338907469342253,
+        0.07695153533111362,
+        0.9057971014492755,
+        0.4668886422493526
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "assurance_unfulfilled",
+        "value": "Assurances to procure wheelchair‑accessible vehicle were not fulfilled"
+      }
+    },
+    {
+      "id": "E6",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "Within the same budget an Omni or Eeco could be procured, which could be made accessible with some additional cost (approximately Rs. 50000).",
+      "bbox": [
+        0.18338907469342253,
+        0.07695153533111362,
+        0.9057971014492755,
+        0.4668886422493526
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "vehicle_alternative",
+        "value": "An Omni or Eeco could be bought within budget and made accessible for ~Rs.50,000"
+      }
+    },
+    {
+      "id": "E7",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5.pdf",
+      "page": 3,
+      "paragraph": null,
+      "locator": "p. 3",
+      "kind": "unverified_quote",
+      "party": "applicant",
+      "text": "He was demanding a secured transportation support by institutional transport service to keep up his official engagements like his all other faculty colleagues",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "FAILED: not found on cited page",
+      "claim": {
+        "type": "restriction_cited",
+        "topic": "transport_demand",
+        "value": "Requires institutional transport support comparable to other faculty"
+      }
+    },
+    {
+      "id": "E8",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "unverified_quote",
+      "party": "respondent",
+      "text": "Option 1: [the complainant] can be permitted to utilize his own (modified) car with his own driver for the travel within Bangalore limits only, for official duties... reimbursement ... maximum ceiling of Rs.24/- per kilometre",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "FAILED: not found on cited page",
+      "claim": {
+        "type": "condition",
+        "topic": "option1",
+        "value": "Use own car with driver, reimbursement up to Rs.24 per km"
+      }
+    },
+    {
+      "id": "E9",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "unverified_quote",
+      "party": "respondent",
+      "text": "Option 2: He may else utilize the taxi service for wheelchair users from \"Mobility India\" ... reimbursement ... Rs.24/- per km",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "FAILED: not found on cited page",
+      "claim": {
+        "type": "condition",
+        "topic": "option2",
+        "value": "Use Mobility India wheelchair‑accessible taxi, reimbursement up to Rs.24 per km"
+      }
+    },
+    {
+      "id": "E10",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5.pdf",
+      "page": 3,
+      "paragraph": null,
+      "locator": "p. 3",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "Mobility India Bangalore Chapter has only two vans. It needs prior appointment for a ride and often fails even have no guarantee to keep up its prescheduled appointment due to paucity of drivers.",
+      "bbox": [
+        0.1820212171970966,
+        0.2637037037037038,
+        0.9084310441094361,
+        0.7285185185185186
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "mobility_india_limitations",
+        "value": "Mobility India service limited to two vans and unreliable"
+      }
+    },
+    {
+      "id": "E11",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/f66531aa71577e877a7f10aca14f63585d076e5e502d21ee944815c5577707b5.pdf",
+      "page": 3,
+      "paragraph": null,
+      "locator": "p. 3",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "The most suitable and economically viable measure is to close down the institute transport service and outsource the entire operation.",
+      "bbox": [
+        0.1820212171970966,
+        0.2637037037037038,
+        0.9084310441094361,
+        0.7285185185185186
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "exception_ground",
+        "topic": "suggestion_outsource",
+        "value": "Suggests outsourcing transport to save costs"
+      }
+    }
+  ],
+  "policy_refs": [
+    {
+      "id": "RPWD2016",
+      "title": "Rights of Persons with Disabilities Act, 2016"
+    },
+    {
+      "id": "TA_rules",
+      "title": "Travel Allowance (TA) rules of the Central Government"
+    }
+  ],
+  "missing_information": [
+    {
+      "key": "authorization_record",
+      "description": "No documentation provided showing authorization for procurement of a wheelchair‑accessible vehicle.",
+      "blocking": false
+    },
+    {
+      "key": "unclassified",
+      "description": "Model flagged a possible conflict on transport_demand: Applicant demands guaranteed institutional transport, while respondent offers only reimbursement for private car use or a limited taxi service.",
+      "blocking": false
+    },
+    {
+      "key": "unclassified",
+      "description": "Model flagged a possible conflict on option2: Respondent's Option 2 relies on Mobility India, which applicant claims is insufficient and unreliable.",
+      "blocking": false
+    },
+    {
+      "key": "unclassified",
+      "description": "Model flagged a possible conflict on vehicle_accessibility: Applicant states institute vehicles are not wheelchair accessible; respondent does not propose making existing fleet accessible.",
+      "blocking": false
+    }
+  ],
+  "split": "test",
+  "synthetic": false,
+  "claims_reviewed": false
+}

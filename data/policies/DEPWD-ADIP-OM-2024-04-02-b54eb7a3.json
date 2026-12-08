@@ -1,0 +1,33 @@
+{
+  "id": "DEPWD-ADIP-OM-2024-04-02",
+  "title": "ADIP Scheme, revised (DEPwD OM dated 02.04.2024)",
+  "version": "No. 4-2(12)/2020-DD-I (19233)",
+  "effective_from": "2024-04-01",
+  "effective_to": "2026-03-31",
+  "verification": "verified",
+  "source": "https://adip.depwd.gov.in/files/ADIP_English.pdf; checked 2026-12-04 by an AI assistant: government web address, number and date read from the document; later amendments not checked; conditions set 2026-12-05, based on: Section 6.0(i)-(vi), eligibility of beneficiaries (pages 6-7): the waiting period is 3 years, 1 year for children below 12; some children with less than 40 percent disability are covered through joint certification. Drafted by the AI from the document on 2026-12-05, please confirm.",
+  "allows_exception": false,
+  "conditions": [
+    {
+      "topic": "indian_citizen",
+      "required_value": "yes"
+    },
+    {
+      "topic": "disability_card_40_percent",
+      "required_value": "yes"
+    },
+    {
+      "topic": "aadhaar",
+      "required_value": "yes"
+    },
+    {
+      "topic": "monthly_income_within_30000",
+      "required_value": "yes"
+    },
+    {
+      "topic": "no_assistance_in_waiting_period",
+      "required_value": "yes"
+    }
+  ],
+  "synthetic": false
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SYN-POLICY",
+  "title": "SYNTHETIC TEST policy (not a real rule)",
+  "version": "test-1",
+  "effective_from": "2020-01-01",
+  "effective_to": "2030-12-31",
+  "verification": "verified",
+  "source": "synthetic fixture",
+  "allows_exception": true,
+  "conditions": [
+    {
+      "topic": "prescription",
+      "required_value": "valid"
+    }
+  ],
+  "synthetic": true
+}

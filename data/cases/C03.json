@@ -1,0 +1,156 @@
+{
+  "case_id": "C03",
+  "case_number": "CCPD-AD-0020/2026",
+  "date": "2026-08-17",
+  "date_basis": "CCPD August docket",
+  "authority": "Chief Commissioner for Persons with Disabilities",
+  "program": "CGHS reimbursement",
+  "program_family": "medical_reimbursement",
+  "category": "individual_reimbursement",
+  "device": "Bilateral cochlear implantation",
+  "issue_type": "Policy scope versus medical recommendation as described in the order",
+  "request": "What action can be taken when a second implant is medically recommended but the cited reimbursement policy covers unilateral implantation?",
+  "positions": {
+    "position_a": "The complainant described the 2009 policy as covering unilateral implantation only. CGHS acknowledged the old policy and a pending review.",
+    "position_b": "The complainant reported a medical recommendation for bilateral implantation."
+  },
+  "documents": [
+    {
+      "id": "D0",
+      "title": "Annotated dataset summaries",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/09/202609081124219623.pdf",
+      "path": null,
+      "sha256": null
+    },
+    {
+      "id": "D1",
+      "title": "CCPD order file, case CCPD-AD-0020/2026",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/09/202609081124219623.pdf",
+      "path": null,
+      "sha256": "54a1300d839d90d3ce0ed5ddafd7008128d6f8ab569b38167566efca5ec88141"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "document_id": "D0",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/09/202609081124219623.pdf",
+      "source_path": null,
+      "page": null,
+      "paragraph": null,
+      "locator": "pp. 1–2, submissions",
+      "kind": "summary",
+      "party": "applicant",
+      "text": "The complainant described the 2009 policy as covering unilateral implantation only. CGHS acknowledged the old policy and a pending review.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": null,
+      "claim": {
+        "type": "restriction_cited",
+        "topic": "bilateral_coverage",
+        "value": "unilateral_only"
+      }
+    },
+    {
+      "id": "E2",
+      "document_id": "D0",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/09/202609081124219623.pdf",
+      "source_path": null,
+      "page": null,
+      "paragraph": null,
+      "locator": "pp. 1–2, submissions",
+      "kind": "summary",
+      "party": "applicant",
+      "text": "The complainant reported a medical recommendation for bilateral implantation.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": null,
+      "claim": {
+        "type": "exception_ground",
+        "topic": "medical_need",
+        "value": "bilateral_recommended"
+      }
+    },
+    {
+      "id": "E3",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/09/202609081124219623.pdf",
+      "source_path": null,
+      "page": 1,
+      "paragraph": "2",
+      "locator": "p. 1, para. 2",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "He submitted that the existing CGHS Office Memorandum dated 12.06.2009 permits reimbursement only for unilateral cochlear implantation",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "copied from PDF text layer, 2026-12-03",
+      "claim": {
+        "type": "restriction_cited",
+        "topic": "bilateral_coverage",
+        "value": "unilateral_only"
+      }
+    },
+    {
+      "id": "E4",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/09/202609081124219623.pdf",
+      "source_path": null,
+      "page": 2,
+      "paragraph": "2",
+      "locator": "p. 2, para. 2",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "According to the complainant, bilateral cochlear implantation has been medically recommended for better hearing outcomes, particularly in noisy environments, and early intervention is important for the child's development.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "copied from PDF text layer, 2026-12-03",
+      "claim": {
+        "type": "exception_ground",
+        "topic": "medical_need",
+        "value": "bilateral_recommended"
+      }
+    },
+    {
+      "id": "E5",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/09/202609081124219623.pdf",
+      "source_path": null,
+      "page": 2,
+      "paragraph": "3",
+      "locator": "p. 2, para. 3",
+      "kind": "verified_quote",
+      "party": "respondent",
+      "text": "The representative of CGHS acknowledged that the policy governing cochlear implants was issued in 2009 and that no revision of the prescribed rates has taken place thereafter.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "copied from PDF text layer, 2026-12-03",
+      "claim": {
+        "type": "fact",
+        "topic": "policy_revision",
+        "value": "not_revised"
+      }
+    }
+  ],
+  "policy_refs": [
+    {
+      "id": "MOHFW-OM-2009-06-12",
+      "title": "CGHS Office Memorandum dated 12.06.2009"
+    }
+  ],
+  "missing_information": [
+    {
+      "key": "assessment",
+      "description": "Underlying medical recommendation",
+      "blocking": false
+    },
+    {
+      "key": "operative_policy",
+      "description": "Committee findings and any later policy revision",
+      "blocking": true
+    }
+  ],
+  "split": "blind",
+  "synthetic": false,
+  "claims_reviewed": true
+}

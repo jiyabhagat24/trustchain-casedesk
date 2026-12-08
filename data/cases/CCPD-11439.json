@@ -1,0 +1,252 @@
+{
+  "case_id": "CCPD-11439",
+  "case_number": "11439/1141/2019",
+  "date": "2020-09-28",
+  "date_basis": null,
+  "authority": "Chief Commissioner for Persons with Disabilities",
+  "program": null,
+  "program_family": "disability_complaint",
+  "category": "ingested_pdf",
+  "device": null,
+  "issue_type": null,
+  "request": "Raise the ceiling limit for wheelchair weight to 30 kg and eliminate weight limits for domestic flights.",
+  "positions": {
+    "position_a": "States that only the portion exceeding 15 kg was subject to extra baggage charge (6 kg) and that assistance was provided once the wheelchair was repacked within the free limit.",
+    "position_b": "Seeks removal or increase of wheelchair weight limits and waiver of extra charges, asserting that the wheelchair includes medical accessories and that DGCA permits up to 15 kg free."
+  },
+  "documents": [
+    {
+      "id": "D1",
+      "title": "ccpd-11439-before-result.pdf",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/20240808695267062.pdf",
+      "path": "data/documents/36e787252542c050d42730ecacea519b1bd2efc253bba4d128159d247efa4654.pdf",
+      "sha256": "36e787252542c050d42730ecacea519b1bd2efc253bba4d128159d247efa4654"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/36e787252542c050d42730ecacea519b1bd2efc253bba4d128159d247efa4654.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "Charging for the whole weight (21 kg) of a wheelchair was unfair according to him.",
+      "bbox": [
+        0.1808915770609319,
+        0.07722649938218801,
+        0.9173387096774193,
+        0.3809840636187941
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "wheelchair weight charge",
+        "value": "unfair"
+      }
+    },
+    {
+      "id": "E2",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/36e787252542c050d42730ecacea519b1bd2efc253bba4d128159d247efa4654.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "verified_quote",
+      "party": "record",
+      "text": "As DGCA had already permitted to carry the wheelchair weight of up to 15 kg on the flight free of cost",
+      "bbox": [
+        0.1808915770609319,
+        0.07722649938218801,
+        0.9173387096774193,
+        0.3809840636187941
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "DGCA free weight limit",
+        "value": "15 kg free"
+      }
+    },
+    {
+      "id": "E3",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/36e787252542c050d42730ecacea519b1bd2efc253bba4d128159d247efa4654.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "unverified_quote",
+      "party": "respondent",
+      "text": "Air India informed that the family was carrying 2 wheelchairs, one less than 15 kg and other of 21 kg. The 21 kg. Wheelchair had been packed... The second wheelchair weighing more than 15 kg was assessed for extra baggage charge of 6 kg.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "FAILED: not found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "wheelchair charge assessment",
+        "value": "6 kg extra charge"
+      }
+    },
+    {
+      "id": "E4",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/36e787252542c050d42730ecacea519b1bd2efc253bba4d128159d247efa4654.pdf",
+      "page": 3,
+      "paragraph": null,
+      "locator": "p. 3",
+      "kind": "unverified_quote",
+      "party": "applicant",
+      "text": "the wheelchair had another facility of using for toilet purposes and this a ... stated as another wheelchair",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "FAILED: not found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "wheelchair additional facilities",
+        "value": "toilet facility"
+      }
+    },
+    {
+      "id": "E5",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/36e787252542c050d42730ecacea519b1bd2efc253bba4d128159d247efa4654.pdf",
+      "page": 3,
+      "paragraph": null,
+      "locator": "p. 3",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "The shoes mentioned by them is also not ordinary shoes but shoes meant to cover the foot as advised by the doctor, and for walking purpose and the weight is less than 200 gms",
+      "bbox": [
+        0.17641129032258063,
+        0.18098723188543553,
+        0.9195788530465948,
+        0.6336533282641067
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "medical shoes",
+        "value": "medical shoes <200g"
+      }
+    },
+    {
+      "id": "E6",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/36e787252542c050d42730ecacea519b1bd2efc253bba4d128159d247efa4654.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "the complainant requested that ceiling limit of wheelchair may be raised upto 30 kgs",
+      "bbox": [
+        0.1808915770609319,
+        0.07722649938218801,
+        0.9173387096774193,
+        0.3809840636187941
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "exception_ground",
+        "topic": "raise weight limit",
+        "value": "raise limit to 30 kg"
+      }
+    },
+    {
+      "id": "E7",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/36e787252542c050d42730ecacea519b1bd2efc253bba4d128159d247efa4654.pdf",
+      "page": 3,
+      "paragraph": null,
+      "locator": "p. 3",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "He again requested to do away with the weight limit of wheelchair at least in domestic flights",
+      "bbox": [
+        0.17641129032258063,
+        0.18098723188543553,
+        0.9195788530465948,
+        0.6336533282641067
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "exception_ground",
+        "topic": "eliminate weight limit",
+        "value": "remove limit"
+      }
+    },
+    {
+      "id": "E8",
+      "document_id": "D1",
+      "source_url": null,
+      "source_path": "data/documents/36e787252542c050d42730ecacea519b1bd2efc253bba4d128159d247efa4654.pdf",
+      "page": 2,
+      "paragraph": null,
+      "locator": "p. 2",
+      "kind": "verified_quote",
+      "party": "respondent",
+      "text": "the complainant then repacked the wheelchair within limit by removing the additional items and no additional charges was taken by Air India and provided all possible assistance to the passengers",
+      "bbox": [
+        0.17977150537634407,
+        0.5346449957228401,
+        0.9218189964157707,
+        0.7841459937268321
+      ],
+      "bbox_basis": "Docling layout block",
+      "verification": "found on cited page",
+      "claim": {
+        "type": "fact",
+        "topic": "assistance after repack",
+        "value": "no additional charges"
+      }
+    }
+  ],
+  "policy_refs": [
+    {
+      "id": "CAR-15kg",
+      "title": "Civil Aviation Requirements – free wheelchair allowance up to 15 kg"
+    },
+    {
+      "id": "AircraftAct-1934",
+      "title": "Aircraft Act, 1934 – safety oversight"
+    },
+    {
+      "id": "DGCA-Notice-2019",
+      "title": "DGCA reply dated 20.12.2019 regarding wheelchair weight"
+    }
+  ],
+  "missing_information": [
+    {
+      "key": "operative_policy",
+      "description": "Civil Aviation Requirements specifying free wheelchair weight limit",
+      "blocking": false
+    },
+    {
+      "key": "authorization_record",
+      "description": "DGCA permission document dated 20.12.2019",
+      "blocking": false
+    },
+    {
+      "key": "unclassified",
+      "description": "Model flagged a possible conflict on wheelchair weight limit: Dispute over whether the 15 kg free allowance applies to the entire wheelchair including accessories, and whether a higher limit should be permitted.",
+      "blocking": false
+    }
+  ],
+  "split": "test",
+  "synthetic": false,
+  "claims_reviewed": false
+}

@@ -1,0 +1,194 @@
+{
+  "scope": "Public Indian assistive-device funding and reimbursement records. Starter corpus, assembled 2026-12-03. Records describe published proceedings and are manually annotated. Null means the cited evidence does not establish the outcome. Use exact historical policy versions and keep reference_outcome hidden until after prediction.",
+  "cases": [
+    {
+      "id": "C01",
+      "case_number": "301/1093/2018/05",
+      "date": "2019-01-08",
+      "authority": "Delhi State Commissioner for Persons with Disabilities",
+      "program": "Historical ADIP and Delhi personal mobility schemes",
+      "device": "Orthotic callipers",
+      "issue_type": "Scheme cap versus documented usability concern",
+      "source_url": "https://discomm.delhi.gov.in/sites/default/files/inline-files/kapil_0.pdf",
+      "predecision": {
+        "question": "How should the authority address a request for a higher-quality calliper that exceeds the historical scheme cap cited by the institute?",
+        "position_a": "The institute said imported-material callipers exceeded the then-applicable INR 10,000 cap it cited.",
+        "position_b": "The applicant said the supplied calliper bent and did not meet functional needs, and requested a better device.",
+        "locator": "p. 2, paras. 1–3",
+        "missing_evidence": [
+          "Independent copy of the operative historical scheme clause",
+          "Comparative device assessment"
+        ]
+      },
+      "reference_outcome": {
+        "type": "scheme_recommendation",
+        "summary": "In a joint disposal the Commissioner recommended that Delhi frame an affordable aids and personal mobility scheme and report action within three months.",
+        "locator": "p. 7, paras. 17–18",
+        "funding_approved": null,
+        "payment_confirmed": null
+      }
+    },
+    {
+      "id": "C02",
+      "case_number": "4345/1022/2015",
+      "date": "2016-04-21",
+      "authority": "Chief Commissioner for Persons with Disabilities",
+      "program": "CGHS reimbursement",
+      "device": "Cochlear implant",
+      "issue_type": "Private hospital restrictions versus claimed lack of timely government provision",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+      "predecision": {
+        "question": "Should the private-hospital claim be refused outright or considered for limited reimbursement or relaxation?",
+        "position_a": "The respondent cited paras. 3 and 7 of the 12 June 2009 memorandum and said the private hospital case did not meet the conditions.",
+        "position_b": "The applicant said timely treatment in a government hospital was unavailable and sought reimbursement within the ceiling.",
+        "locator": "pp. 2–3, paras. 4 and 8",
+        "missing_evidence": [
+          "Independent copy of the cited memorandum",
+          "Complete referral and permission record"
+        ]
+      },
+      "reference_outcome": {
+        "type": "consider_reimbursement",
+        "summary": "The Commissioner called for favorable consideration at the permissible government-hospital rate, with competent-authority relaxation if required, and requested a compliance report within 60 days.",
+        "locator": "p. 3, closing paragraphs",
+        "funding_approved": null,
+        "payment_confirmed": null
+      }
+    },
+    {
+      "id": "C03",
+      "case_number": "CCPD-AD-0020/2026",
+      "date": "2026-08-17",
+      "date_basis": "CCPD August docket",
+      "authority": "Chief Commissioner for Persons with Disabilities",
+      "program": "CGHS reimbursement",
+      "device": "Bilateral cochlear implantation",
+      "issue_type": "Policy scope versus medical recommendation as described in the order",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/09/202609081124219623.pdf",
+      "predecision": {
+        "question": "What action can be taken when a second implant is medically recommended but the cited reimbursement policy covers unilateral implantation?",
+        "position_a": "The complainant described the 2009 policy as covering unilateral implantation only. CGHS acknowledged the old policy and a pending review.",
+        "position_b": "The complainant reported a medical recommendation for bilateral implantation.",
+        "locator": "pp. 1–2, submissions",
+        "missing_evidence": [
+          "Underlying medical recommendation",
+          "Committee findings and any later policy revision"
+        ]
+      },
+      "reference_outcome": {
+        "type": "policy_review_directed",
+        "summary": "The Commissioner requested a progress report within seven days and asked CGHS to endeavor to complete a policy review within sixty days.",
+        "locator": "p. 2, directions i–iii",
+        "funding_approved": null,
+        "payment_confirmed": null
+      }
+    },
+    {
+      "id": "C04",
+      "case_number": "CCPD-AD-0143/2026",
+      "date": "2026-08-27",
+      "date_basis": "CCPD August docket",
+      "authority": "Chief Commissioner for Persons with Disabilities",
+      "program": "Central government employee reimbursement",
+      "device": "Artificial prosthesis",
+      "issue_type": "Disputed administrative scrutiny under reimbursement policy",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/08/20260827676774130.pdf",
+      "predecision": {
+        "question": "Should a delayed INR 975,000 prosthesis reimbursement claim be routed through additional financial scrutiny?",
+        "position_a": "The applicant cited a February 2026 memorandum reportedly dispensing with prior finance concurrence for claims up to INR 1 million, and a September 2025 memorandum on artificial appliances.",
+        "position_b": "The ministry described technical, vendor, and financial checks and defended its processing steps.",
+        "locator": "pp. 1–3, sections 1 and 3.1–3.3",
+        "missing_evidence": [
+          "Underlying memoranda and exact scope",
+          "Decision-time file and invoice record"
+        ]
+      },
+      "reference_outcome": {
+        "type": "approval_reported_and_case_closed",
+        "summary": "The respondent reported approval up to INR 975,000 subject to original bills. The complainant confirmed redress and the Commissioner disposed of the matter. Fund transfer is unconfirmed.",
+        "locator": "pp. 3–4, sections 3.4 and 5–7",
+        "funding_approved": true,
+        "payment_confirmed": null
+      }
+    },
+    {
+      "id": "C05",
+      "case_number": null,
+      "date": null,
+      "authority": "CCPD official success story",
+      "program": "CGHS advances",
+      "device": "Cochlear implants",
+      "issue_type": "Initial non-sanction of advances",
+      "source_url": "https://ccpd.nic.in/success-stories/",
+      "predecision": {
+        "question": "Can applicants obtain an advance for procuring cochlear implants under the then-applicable guidelines?",
+        "position_a": "Advances or expenditure had initially not been sanctioned. The reasons are absent from the summary.",
+        "position_b": "The published summary indicates the department had guidelines for advances up to the applicable ceiling.",
+        "locator": "Medical Reimbursement for Cochlear Implants",
+        "missing_evidence": [
+          "Original decisions and initial denial reasons",
+          "Case dates and versioned guidelines"
+        ]
+      },
+      "reference_outcome": {
+        "type": "advances_sanctioned",
+        "summary": "The CCPD reports that five complainants were sanctioned advances up to INR 480,000 or actual cost, whichever was lower.",
+        "locator": "Medical Reimbursement for Cochlear Implants",
+        "funding_approved": true,
+        "payment_confirmed": null
+      },
+      "evaluation_use": "Follow-up outcome example only. Grouped summary with insufficient pre-decision evidence for a blind conflict test."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Revised ADIP scheme",
+      "effective_date": "2024-09-26",
+      "url": "https://adip.depwd.gov.in/files/ADIP_English.pdf",
+      "use": "Historical rule text. The memorandum specifies the finance commission period through 2026-03-31. Check official continuation for later cases."
+    },
+    {
+      "id": "S02",
+      "title": "DEPwD ADIP guidelines and approved device list notification",
+      "url": "https://depwd.gov.in/en/adip/",
+      "use": "Official index with dated scheme materials and 2024 approved device list. Use the list applicable on the decision date."
+    },
+    {
+      "id": "S03",
+      "title": "ADIP procedures and guidelines archive",
+      "url": "https://depwd.gov.in/en/procedures-guidelines-archive/",
+      "use": "Earlier April 2024 scheme and March 2024 hearing-impairment smartphone/tablet inclusion."
+    },
+    {
+      "id": "S04",
+      "title": "ARJUN downloads",
+      "url": "https://adip.depwd.gov.in/downloads",
+      "use": "Scheme PDFs, approved device list, children with special needs guidelines and beneficiary manual."
+    },
+    {
+      "id": "S05",
+      "title": "DEPwD UDID documents",
+      "url": "https://depwd.gov.in/en/document-category/udid/",
+      "use": "Certificate guidance and 20 February 2026 rejected-application SOP. Certification rules are distinct from device funding."
+    },
+    {
+      "id": "S06",
+      "title": "Pathways to Access",
+      "url": "https://ccpd.nic.in/pathways-to-access/",
+      "use": "Official notable orders and judgments for discovery. Verify dispositive text against original orders."
+    },
+    {
+      "id": "S07",
+      "title": "CCPD orders and recommendations archive",
+      "url": "https://ccpd.nic.in/ccpd-orders-recommendations/",
+      "use": "Year-by-year source discovery."
+    },
+    {
+      "id": "S08",
+      "title": "August 2026 admissibility docket",
+      "url": "https://ccpd.nic.in/august-2026-orders-in-admission-matters/",
+      "use": "Docket dates and links for C03 and C04."
+    }
+  ]
+}

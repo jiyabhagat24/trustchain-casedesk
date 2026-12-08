@@ -1,0 +1,10 @@
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+httpx==0.29.0
+python-multipart
+openai==3.63.0
+python-dotenv
+pytest==9.2.0
+pypdfium2
+pillow

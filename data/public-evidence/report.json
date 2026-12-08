@@ -1,0 +1,243 @@
+{
+  "training_cases": [
+    "C02-4345",
+    "CAT-PRAMOD",
+    "PHHC-RAM-PAL",
+    "NCDRC-PADMAJA",
+    "CAT-NAYAK-260-00720",
+    "CCPD-AD-0143",
+    "PHHC-PARAMJIT",
+    "GHC-ANNUAL-2018"
+  ],
+  "test_cases": [
+    "PATNA-15943",
+    "CCPD-5307",
+    "DCDRC-CC-43"
+  ],
+  "training_passages": 43,
+  "corpus_sha256": "625be8d83e75949e5cb7c1e471bcc34bc71444ad703f17a06d9902f0c1a71026",
+  "label_selection": "Leave one training case out. Test cases never inform feature or threshold selection.",
+  "selected": {
+    "algorithm": "naive_bayes",
+    "features": "character",
+    "threshold": 0,
+    "passages": 43,
+    "expected_labels": 17,
+    "predicted_labels": 47,
+    "correct_labels": 15,
+    "precision": 0.3191,
+    "recall": 0.8824,
+    "f1": 0.4688,
+    "exact_passages": 18
+  },
+  "validation_candidates": [
+    {
+      "algorithm": "naive_bayes",
+      "features": "word",
+      "threshold": 0,
+      "passages": 43,
+      "expected_labels": 17,
+      "predicted_labels": 20,
+      "correct_labels": 6,
+      "precision": 0.3,
+      "recall": 0.3529,
+      "f1": 0.3243,
+      "exact_passages": 21
+    },
+    {
+      "algorithm": "naive_bayes",
+      "features": "word",
+      "threshold": 1.5,
+      "passages": 43,
+      "expected_labels": 17,
+      "predicted_labels": 8,
+      "correct_labels": 3,
+      "precision": 0.375,
+      "recall": 0.1765,
+      "f1": 0.24,
+      "exact_passages": 24
+    },
+    {
+      "algorithm": "naive_bayes",
+      "features": "word",
+      "threshold": 3,
+      "passages": 43,
+      "expected_labels": 17,
+      "predicted_labels": 2,
+      "correct_labels": 1,
+      "precision": 0.5,
+      "recall": 0.0588,
+      "f1": 0.1053,
+      "exact_passages": 26
+    },
+    {
+      "algorithm": "naive_bayes",
+      "features": "character",
+      "threshold": 0,
+      "passages": 43,
+      "expected_labels": 17,
+      "predicted_labels": 47,
+      "correct_labels": 15,
+      "precision": 0.3191,
+      "recall": 0.8824,
+      "f1": 0.4688,
+      "exact_passages": 18
+    },
+    {
+      "algorithm": "naive_bayes",
+      "features": "character",
+      "threshold": 1.5,
+      "passages": 43,
+      "expected_labels": 17,
+      "predicted_labels": 34,
+      "correct_labels": 11,
+      "precision": 0.3235,
+      "recall": 0.6471,
+      "f1": 0.4314,
+      "exact_passages": 19
+    },
+    {
+      "algorithm": "naive_bayes",
+      "features": "character",
+      "threshold": 3,
+      "passages": 43,
+      "expected_labels": 17,
+      "predicted_labels": 23,
+      "correct_labels": 8,
+      "precision": 0.3478,
+      "recall": 0.4706,
+      "f1": 0.4,
+      "exact_passages": 20
+    },
+    {
+      "algorithm": "logistic",
+      "features": "word",
+      "threshold": -0.25,
+      "passages": 43,
+      "expected_labels": 17,
+      "predicted_labels": 9,
+      "correct_labels": 5,
+      "precision": 0.5556,
+      "recall": 0.2941,
+      "f1": 0.3846,
+      "exact_passages": 27
+    },
+    {
+      "algorithm": "logistic",
+      "features": "word",
+      "threshold": 0,
+      "passages": 43,
+      "expected_labels": 17,
+      "predicted_labels": 5,
+      "correct_labels": 4,
+      "precision": 0.8,
+      "recall": 0.2353,
+      "f1": 0.3636,
+      "exact_passages": 29
+    },
+    {
+      "algorithm": "logistic",
+      "features": "word",
+      "threshold": 0.25,
+      "passages": 43,
+      "expected_labels": 17,
+      "predicted_labels": 4,
+      "correct_labels": 3,
+      "precision": 0.75,
+      "recall": 0.1765,
+      "f1": 0.2857,
+      "exact_passages": 28
+    },
+    {
+      "algorithm": "logistic",
+      "features": "character",
+      "threshold": -0.25,
+      "passages": 43,
+      "expected_labels": 17,
+      "predicted_labels": 18,
+      "correct_labels": 8,
+      "precision": 0.4444,
+      "recall": 0.4706,
+      "f1": 0.4571,
+      "exact_passages": 24
+    },
+    {
+      "algorithm": "logistic",
+      "features": "character",
+      "threshold": 0,
+      "passages": 43,
+      "expected_labels": 17,
+      "predicted_labels": 15,
+      "correct_labels": 5,
+      "precision": 0.3333,
+      "recall": 0.2941,
+      "f1": 0.3125,
+      "exact_passages": 21
+    },
+    {
+      "algorithm": "logistic",
+      "features": "character",
+      "threshold": 0.25,
+      "passages": 43,
+      "expected_labels": 17,
+      "predicted_labels": 8,
+      "correct_labels": 4,
+      "precision": 0.5,
+      "recall": 0.2353,
+      "f1": 0.32,
+      "exact_passages": 26
+    }
+  ],
+  "keyword_baseline": {
+    "passages": 14,
+    "expected_labels": 3,
+    "predicted_labels": 5,
+    "correct_labels": 3,
+    "precision": 0.6,
+    "recall": 1.0,
+    "f1": 0.75,
+    "exact_passages": 12
+  },
+  "held_out": {
+    "passages": 14,
+    "expected_labels": 3,
+    "predicted_labels": 13,
+    "correct_labels": 2,
+    "precision": 0.1538,
+    "recall": 0.6667,
+    "f1": 0.25,
+    "exact_passages": 6
+  },
+  "per_label": {
+    "actual_amount": {
+      "passages": 14,
+      "expected_labels": 2,
+      "predicted_labels": 6,
+      "correct_labels": 2,
+      "precision": 0.3333,
+      "recall": 1.0,
+      "f1": 0.5,
+      "exact_passages": 10
+    },
+    "authorization_status": {
+      "passages": 14,
+      "expected_labels": 0,
+      "predicted_labels": 4,
+      "correct_labels": 0,
+      "precision": 0.0,
+      "recall": 0,
+      "f1": 0.0,
+      "exact_passages": 10
+    },
+    "clinical_recommendation": {
+      "passages": 14,
+      "expected_labels": 1,
+      "predicted_labels": 3,
+      "correct_labels": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_passages": 10
+    }
+  }
+}

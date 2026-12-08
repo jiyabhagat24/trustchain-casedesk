@@ -1,0 +1,140 @@
+{
+  "case_id": "C04",
+  "case_number": "CCPD-AD-0143/2026",
+  "date": "2026-08-27",
+  "date_basis": "CCPD August docket",
+  "authority": "Chief Commissioner for Persons with Disabilities",
+  "program": "Central government employee reimbursement",
+  "program_family": "medical_reimbursement",
+  "category": "individual_reimbursement",
+  "device": "Artificial prosthesis",
+  "issue_type": "Disputed administrative scrutiny under reimbursement policy",
+  "request": "Should a delayed INR 975,000 prosthesis reimbursement claim be routed through additional financial scrutiny?",
+  "positions": {
+    "position_a": "The applicant cited a February 2026 memorandum reportedly dispensing with prior finance concurrence for claims up to INR 1 million, and a September 2025 memorandum on artificial appliances.",
+    "position_b": "The ministry described technical, vendor, and financial checks and defended its processing steps."
+  },
+  "documents": [
+    {
+      "id": "D0",
+      "title": "Annotated dataset summaries",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/08/20260827676774130.pdf",
+      "path": null,
+      "sha256": null
+    },
+    {
+      "id": "D1",
+      "title": "CCPD order file, case CCPD-AD-0143/2026",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/08/20260827676774130.pdf",
+      "path": null,
+      "sha256": "deae3dcf48c0417eb5ab8c9b0050c6a78bfc7f0412ad1ffac3a0468bb745186e"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "document_id": "D0",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/08/20260827676774130.pdf",
+      "source_path": null,
+      "page": null,
+      "paragraph": null,
+      "locator": "pp. 1–3, sections 1 and 3.1–3.3",
+      "kind": "summary",
+      "party": "applicant",
+      "text": "The applicant cited a February 2026 memorandum reportedly dispensing with prior finance concurrence for claims up to INR 1 million, and a September 2025 memorandum on artificial appliances.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": null,
+      "claim": {
+        "type": "fact",
+        "topic": "finance_concurrence",
+        "value": "not_required"
+      }
+    },
+    {
+      "id": "E2",
+      "document_id": "D0",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/08/20260827676774130.pdf",
+      "source_path": null,
+      "page": null,
+      "paragraph": null,
+      "locator": "pp. 1–3, sections 1 and 3.1–3.3",
+      "kind": "summary",
+      "party": "respondent",
+      "text": "The ministry described technical, vendor, and financial checks and defended its processing steps.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": null,
+      "claim": {
+        "type": "fact",
+        "topic": "finance_concurrence",
+        "value": "scrutiny_required"
+      }
+    },
+    {
+      "id": "E3",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/08/20260827676774130.pdf",
+      "source_path": null,
+      "page": 1,
+      "paragraph": "1.1",
+      "locator": "p. 1, para. 1.1",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "despite the Office Memorandum dated 16.02.2026 issued by the Ministry of Health & Family Welfare, which dispenses with the requirement of prior concurrence of the Integrated Finance Division (IFD) for medical reimbursement claims up to",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "copied from PDF text layer, 2026-12-03",
+      "claim": {
+        "type": "fact",
+        "topic": "finance_concurrence",
+        "value": "not_required"
+      }
+    },
+    {
+      "id": "E4",
+      "document_id": "D1",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/08/20260827676774130.pdf",
+      "source_path": null,
+      "page": 2,
+      "paragraph": "3.1",
+      "locator": "p. 2, para. 3.1",
+      "kind": "verified_quote",
+      "party": "respondent",
+      "text": "It was submitted that the claim was processed in accordance with the applicable instructions",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "copied from PDF text layer, 2026-12-03",
+      "claim": {
+        "type": "fact",
+        "topic": "finance_concurrence",
+        "value": "scrutiny_required"
+      }
+    }
+  ],
+  "policy_refs": [
+    {
+      "id": "MOHFW-OM-2026-02-16",
+      "title": "MoHFW Office Memorandum dated 16.02.2026"
+    },
+    {
+      "id": "DEPWD-OM-2025-09-22",
+      "title": "DEPwD Office Memorandum dated 22.09.2025"
+    }
+  ],
+  "missing_information": [
+    {
+      "key": "operative_policy",
+      "description": "Underlying memoranda and exact scope",
+      "blocking": true
+    },
+    {
+      "key": "authorization_record",
+      "description": "Decision-time file and invoice record",
+      "blocking": false
+    }
+  ],
+  "split": "blind",
+  "synthetic": false,
+  "claims_reviewed": true
+}

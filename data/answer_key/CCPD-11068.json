@@ -1,0 +1,19 @@
+{
+  "case_id": "CCPD-11068",
+  "case_number": "11068/1101/2019",
+  "published_disposition": "The Commissioner recommended that the institute arrange a suitably modified or new accessible vehicle for the complainant's official travel within three months.",
+  "disposition_type": "relief_recommended",
+  "normalized_label": "APPROVE",
+  "label_status": "MAPPED",
+  "verification": "source_verified",
+  "evaluation_eligible": true,
+  "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408081873939812.pdf",
+  "source_sha256": "a4a5cabe99b041a75b2ac6a15c66e5846b1b50ca2ae8164f9d6e0e03421714d0",
+  "locator": "compilation PDF page 88, para. 4",
+  "verified_quote": "This Court recommends that the respondent will arrange suitably modified accessible vehicle or new vehicle for official movement of the complainant from time to time within three months of issue of these orders.",
+  "date": "2020-10-13",
+  "note": "Not a money claim: access to official transport. Mapped to APPROVE because the relief was recommended. Mapping done by the assistant.",
+  "joint_case_numbers": [],
+  "implementation_outcome": null,
+  "synthetic": false
+}

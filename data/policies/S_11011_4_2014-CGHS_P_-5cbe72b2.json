@@ -1,0 +1,29 @@
+{
+  "id": "S.11011/4/2014-CGHS(P)",
+  "title": "MoHFW memo dated 05.03.2014: CPAP / BIPAP / oxygen concentrator for CGHS (rates revised again in 2019)",
+  "version": "S.11011/4/2014-CGHS(P)",
+  "effective_from": "2014-03-05",
+  "effective_to": null,
+  "verification": "verified",
+  "source": "https://cghs.mohfw.gov.in/CGHSGrievance/FormFlowXACTION?hmode=ftpFileDownload&fileName=21042025122954_Guidelines-and-rates-for-CPAP%2C-BiPAP-and-Oxygen-Concentrator.pdf&folderName=Circular&isGlobal=1 (found by web search; page images read by the AI at the user's request on 2026-12-04; later changes not checked); conditions set 2026-12-05, based on: Para 2(i) proforma filled by the treating physician with investigation reports, 2(iii) undertaking of no claim in the last five years, 2(v) permission or ex-post facto approval considered by the screening committee (pages 1-2). Ceiling rates were revised later. Drafted by the AI from the document on 2026-12-05, please confirm.",
+  "allows_exception": false,
+  "conditions": [
+    {
+      "topic": "prescription",
+      "required_value": "yes"
+    },
+    {
+      "topic": "investigation_report",
+      "required_value": "yes"
+    },
+    {
+      "topic": "no_claim_in_last_5_years",
+      "required_value": "yes"
+    },
+    {
+      "topic": "screening_committee_approval",
+      "required_value": "yes"
+    }
+  ],
+  "synthetic": false
+}

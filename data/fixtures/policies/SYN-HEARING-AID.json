@@ -1,0 +1,15 @@
+{
+  "id": "SYN-HEARING-AID",
+  "title": "MADE-UP hearing aid reimbursement rule (not a real rule)",
+  "version": "demo-1",
+  "effective_from": "2020-01-01",
+  "effective_to": null,
+  "verification": "verified",
+  "source": "Made up for the demonstration. Clause 1: a specialist prescription is required. Clause 2: prior permission must be obtained before purchase.",
+  "allows_exception": false,
+  "conditions": [
+    { "topic": "prescription", "required_value": "yes" },
+    { "topic": "prior_permission", "required_value": "yes" }
+  ],
+  "synthetic": true
+}

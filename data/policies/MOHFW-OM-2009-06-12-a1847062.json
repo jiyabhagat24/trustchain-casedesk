@@ -1,0 +1,25 @@
+{
+  "id": "MOHFW-OM-2009-06-12",
+  "title": "MoHFW Office Memorandum dated 12.06.2009: cochlear implant reimbursement under CGHS / CS(MA)",
+  "version": "F. No. 6-469/2003-CGHS/R&H",
+  "effective_from": "2009-06-12",
+  "effective_to": null,
+  "verification": "verified",
+  "source": "https://cghs.mohfw.gov.in/CGHSGrievance/FormFlowXACTION?hmode=ftpFileDownload&fileName=25032025165257_Reimbursement-of-Cochlear-Implant.pdf&folderName=Circular&isGlobal=1 (found by web search; page images read by the AI at the user's request on 2026-12-04; later changes not checked); conditions set 2026-12-04, based on: Para 3 (surgery only in government hospitals/centres with post-op rehabilitation; reimbursement after standing committee approval) and para 7 (prior permission before surgery); drafted by the AI from the page images, please confirm",
+  "allows_exception": false,
+  "conditions": [
+    {
+      "topic": "implant_centre",
+      "required_value": "government_hospital_or_centre"
+    },
+    {
+      "topic": "standing_committee",
+      "required_value": "approved_and_recommended"
+    },
+    {
+      "topic": "prior_permission",
+      "required_value": "obtained_before_surgery"
+    }
+  ],
+  "synthetic": false
+}

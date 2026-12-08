@@ -1,0 +1,21 @@
+{
+  "id": "DEPWD-OM-2025-09-22",
+  "title": "DEPwD Office Memorandum dated 22.09.2025",
+  "version": "No. 18-130/2025-DD-III",
+  "effective_from": "2025-09-22",
+  "effective_to": null,
+  "verification": "verified",
+  "source": "https://cdnbbsr.s3waas.gov.in/s3e58aea67b01fa747687f038dfde066f6/uploads/2025/09/20250929770894159.pdf (found 2026-12-04; user confirmed they checked it); conditions set 2026-12-05, based on: Paras 2 and 6: for employees with benchmark disabilities; para 8: allowed with the approval of the Secretary of the Department. The 10 lakh and 3 year limits lead to a referral, not a refusal, so they are not listed. Drafted by the AI from the document on 2026-12-05, please confirm.",
+  "allows_exception": false,
+  "conditions": [
+    {
+      "topic": "employee_with_benchmark_disability",
+      "required_value": "yes"
+    },
+    {
+      "topic": "secretary_approval",
+      "required_value": "yes"
+    }
+  ],
+  "synthetic": false
+}

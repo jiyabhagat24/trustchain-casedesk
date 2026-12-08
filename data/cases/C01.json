@@ -1,0 +1,156 @@
+{
+  "case_id": "C01",
+  "case_number": "301/1093/2018/05",
+  "date": "2019-01-08",
+  "date_basis": null,
+  "authority": "Delhi State Commissioner for Persons with Disabilities",
+  "program": "Historical ADIP and Delhi personal mobility schemes",
+  "program_family": "adip_scheme",
+  "category": "individual_assistance",
+  "device": "Orthotic callipers",
+  "issue_type": "Scheme cap versus documented usability concern",
+  "request": "How should the authority address a request for a higher-quality calliper that exceeds the historical scheme cap cited by the institute?",
+  "positions": {
+    "position_a": "The institute said imported-material callipers exceeded the then-applicable INR 10,000 cap it cited.",
+    "position_b": "The applicant said the supplied calliper bent and did not meet functional needs, and requested a better device."
+  },
+  "documents": [
+    {
+      "id": "D0",
+      "title": "Annotated dataset summaries",
+      "url": "https://discomm.delhi.gov.in/sites/default/files/inline-files/kapil_0.pdf",
+      "path": null,
+      "sha256": null
+    },
+    {
+      "id": "D1",
+      "title": "Delhi State Commissioner order file, case 301/1093/2018/05",
+      "url": "https://discomm.delhi.gov.in/sites/default/files/inline-files/kapil_0.pdf",
+      "path": null,
+      "sha256": "e1ddcbeca33378be9be89278f985d5ed53ea3390d1b18a1c572cef94e7dedeac"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "document_id": "D0",
+      "source_url": "https://discomm.delhi.gov.in/sites/default/files/inline-files/kapil_0.pdf",
+      "source_path": null,
+      "page": null,
+      "paragraph": null,
+      "locator": "p. 2, paras. 1–3",
+      "kind": "summary",
+      "party": "respondent",
+      "text": "The institute said imported-material callipers exceeded the then-applicable INR 10,000 cap it cited.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": null,
+      "claim": {
+        "type": "restriction_cited",
+        "topic": "device_eligibility",
+        "value": "over_cap"
+      }
+    },
+    {
+      "id": "E2",
+      "document_id": "D0",
+      "source_url": "https://discomm.delhi.gov.in/sites/default/files/inline-files/kapil_0.pdf",
+      "source_path": null,
+      "page": null,
+      "paragraph": null,
+      "locator": "p. 2, paras. 1–3",
+      "kind": "summary",
+      "party": "applicant",
+      "text": "The applicant said the supplied calliper bent and did not meet functional needs, and requested a better device.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": null,
+      "claim": {
+        "type": "exception_ground",
+        "topic": "device_adequacy",
+        "value": "inadequate"
+      }
+    },
+    {
+      "id": "E3",
+      "document_id": "D1",
+      "source_url": "https://discomm.delhi.gov.in/sites/default/files/inline-files/kapil_0.pdf",
+      "source_path": null,
+      "page": 2,
+      "paragraph": "2",
+      "locator": "p. 2, para. 2",
+      "kind": "verified_quote",
+      "party": "respondent",
+      "text": "The Institute does not provide assistive devices made of imported material (Endolite) as it exceeds the stipulated cost of Rs.10,000/- per device under the scheme of the Govt. of India.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "copied from PDF text layer, 2026-12-03",
+      "claim": {
+        "type": "restriction_cited",
+        "topic": "device_eligibility",
+        "value": "over_cap"
+      }
+    },
+    {
+      "id": "E4",
+      "document_id": "D1",
+      "source_url": "https://discomm.delhi.gov.in/sites/default/files/inline-files/kapil_0.pdf",
+      "source_path": null,
+      "page": 2,
+      "paragraph": "3",
+      "locator": "p. 2, para. 3",
+      "kind": "verified_quote",
+      "party": "applicant",
+      "text": "he stated that the calliper provided under ADIP Scheme of DEPwD did not meet the requirements of most persons with disabilities. These bend very soon and do not have auto flexibility.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "copied from PDF text layer, 2026-12-03",
+      "claim": {
+        "type": "exception_ground",
+        "topic": "device_adequacy",
+        "value": "inadequate"
+      }
+    },
+    {
+      "id": "E5",
+      "document_id": "D1",
+      "source_url": "https://discomm.delhi.gov.in/sites/default/files/inline-files/kapil_0.pdf",
+      "source_path": null,
+      "page": 3,
+      "paragraph": "6",
+      "locator": "p. 3, para. 6",
+      "kind": "verified_quote",
+      "party": "respondent",
+      "text": "the Department at present did not have any scheme to provide Aids & Assistive Devices to persons with disabilities.",
+      "bbox": null,
+      "bbox_basis": null,
+      "verification": "copied from PDF text layer, 2026-12-03",
+      "claim": {
+        "type": "fact",
+        "topic": "state_scheme",
+        "value": "none"
+      }
+    }
+  ],
+  "policy_refs": [
+    {
+      "id": "ADIP-HISTORICAL-CAP",
+      "title": "Historical ADIP scheme cost cap (INR 10,000 per device) as cited by the institute"
+    }
+  ],
+  "missing_information": [
+    {
+      "key": "operative_policy",
+      "description": "Independent copy of the operative historical scheme clause",
+      "blocking": true
+    },
+    {
+      "key": "assessment",
+      "description": "Comparative device assessment",
+      "blocking": false
+    }
+  ],
+  "split": "blind",
+  "synthetic": false,
+  "claims_reviewed": true
+}

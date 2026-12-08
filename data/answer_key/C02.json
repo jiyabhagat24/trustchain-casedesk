@@ -1,0 +1,19 @@
+{
+  "case_id": "C02",
+  "case_number": "4345/1022/2015",
+  "published_disposition": "The Commissioner called for favorable consideration at the permissible government-hospital rate, with competent-authority relaxation if required, and requested a compliance report within 60 days.",
+  "disposition_type": "consider_reimbursement",
+  "normalized_label": "CONSIDER_EXCEPTION",
+  "label_status": "MAPPED",
+  "verification": "source_verified",
+  "evaluation_eligible": true,
+  "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf",
+  "source_sha256": null,
+  "locator": "p. 3, para. 9",
+  "verified_quote": "reimbursement to the extant permissible restricting the reimbursement to the charges for same procedure in a Government hospital may be considered by the respondents favourably and, if necessary, relaxation may be obtained from the Competent Authority",
+  "date": "2016-04-21",
+  "note": null,
+  "joint_case_numbers": [],
+  "implementation_outcome": null,
+  "synthetic": false
+}

@@ -1,0 +1,28 @@
+{
+  "qwen3:1.7b": {
+    "made-up": {
+      "documents": 4,
+      "expected": 6,
+      "fields_right": 4,
+      "returned": 5,
+      "citations_right": 4,
+      "read_ms": 626,
+      "model_ms": 78028,
+      "cached_ms": 31,
+      "failed": 0
+    }
+  },
+  "qwen3:4b": {
+    "made-up": {
+      "documents": 4,
+      "expected": 6,
+      "fields_right": 6,
+      "returned": 6,
+      "citations_right": 5,
+      "read_ms": 79,
+      "model_ms": 173710,
+      "cached_ms": 28,
+      "failed": 0
+    }
+  }
+}

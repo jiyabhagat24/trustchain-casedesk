@@ -1,0 +1,24 @@
+{
+  "case_id": "C04",
+  "case_number": "CCPD-AD-0143/2026",
+  "published_disposition": "The respondent reported approval up to INR 975,000 subject to original bills. The complainant confirmed redress and the Commissioner disposed of the matter. Fund transfer is unconfirmed.",
+  "disposition_type": "approval_reported_and_case_closed",
+  "normalized_label": null,
+  "label_status": "UNMAPPED",
+  "verification": "source_verified",
+  "evaluation_eligible": true,
+  "source_url": "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2026/08/20260827676774130.pdf",
+  "source_sha256": null,
+  "locator": "pp. 3-4, paras. 3.4 and 5-7",
+  "verified_quote": "Accordingly, the case is disposed of.",
+  "date": "2026-08-27",
+  "note": "Closed after the department reported approval. The Commissioner did not rule on the scrutiny question.",
+  "joint_case_numbers": [],
+  "implementation_outcome": {
+    "status": "approval_reported",
+    "detail": "Competent Authority approval of up to INR 975,000 reported, subject to original bills.",
+    "payment_confirmed": null,
+    "device_delivered": null
+  },
+  "synthetic": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "SYN-WHEELCHAIR",
+  "title": "MADE-UP wheelchair replacement rule (not a real rule)",
+  "version": "demo-1",
+  "effective_from": "2020-01-01",
+  "effective_to": null,
+  "verification": "verified",
+  "source": "Made up for the demonstration. Clause 1: early replacement needs the device to be beyond economical repair. Clause 2: a fresh assessment is required.",
+  "allows_exception": false,
+  "conditions": [
+    { "topic": "beyond_repair", "required_value": "yes" },
+    { "topic": "fresh_assessment", "required_value": "yes" }
+  ],
+  "synthetic": true
+}

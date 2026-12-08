@@ -1,0 +1,22 @@
+{
+  "case_id": "C01",
+  "case_number": "301/1093/2018/05",
+  "published_disposition": "In a joint disposal the Commissioner recommended that Delhi frame an affordable aids and personal mobility scheme and report action within three months.",
+  "disposition_type": "scheme_recommendation",
+  "normalized_label": null,
+  "label_status": "UNMAPPED",
+  "verification": "source_verified",
+  "evaluation_eligible": true,
+  "source_url": "https://discomm.delhi.gov.in/sites/default/files/inline-files/kapil_0.pdf",
+  "source_sha256": null,
+  "locator": "p. 7, paras. 17-18",
+  "verified_quote": "It is recommended that the respondent should frame a scheme for providing aids and appliances including motorised vehicles",
+  "date": "2019-01-08",
+  "note": "Joint disposal of 301/1093/2018 and 488/1093/2018. Count once.",
+  "joint_case_numbers": [
+    "301/1093/2018/05",
+    "488/1093/2018/09"
+  ],
+  "implementation_outcome": null,
+  "synthetic": false
+}
