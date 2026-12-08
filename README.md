@@ -1,6 +1,8 @@
-# Case Desk: AI that audits itself before anyone decides
+# TrustChain AI – Case Desk
 
-**SpectoV National Hackathon 2026 · AI track · SNH-AI-05, TrustChain AI: Self-Auditing AI Decision Engine**
+**A self-auditing AI decision engine for assistive-device disputes in India**
+
+SpectoV National Hackathon (SNH’26) · AI track · Challenge SNH-AI-05
 
 A child needed a cochlear implant. His father says the health ministry gave permission but his own department refused
 it, and the department says its file is incomplete. What should an officer do?
