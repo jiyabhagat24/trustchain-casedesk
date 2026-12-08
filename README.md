@@ -13,21 +13,39 @@ for a person when the proof is not there. **A person always makes the final deci
 
 ![Decision with evidence confidence](docs/images/decision.png)
 
-## How it works
+## The AI agents
+
+Case Desk uses a **multi-agent workflow**. Each agent has one job, its own instructions and a fixed output format, and
+every agent runs on the reviewer's own computer through Ollama.
 
 ```mermaid
 flowchart LR
-  A[Case papers] --> B[Local AI reads and quotes]
-  B --> C[Each quote checked against the page]
-  C --> D[Fixed rules, run by OPA]
-  D --> E[Recommendation, confidence, what is missing]
-  E --> F[Person decides]
-  F --> G[Compared with the real outcome]
-  G -->|repeated mistakes lower confidence| D
+  P[Case papers] --> O[Orchestrator]
+  O --> S[1. Specialist agent]
+  S --> G{Quotes verified?}
+  G -->|gap, conflict or failed quote| C[2. Checker agent, second model]
+  C --> G
+  G -->|yes| X[3. Conflict agent]
+  X --> H[Person checks the facts]
+  H --> R[Rules engine]
+  R --> D[Recommendation]
+  H --> F[4. Prediction agent]
+  F -.->|agrees or disagrees| D
 ```
 
-The AI only reads papers and suggests. Written rules make the recommendation, so the same evidence always gives the
-same result. Facts proposed by AI cannot lead to an approval or refusal until a person has checked them.
+| Agent | Model | What it does |
+|---|---|---|
+| **1. Specialist** (one of seven) | `qwen3:4b` | Reads the papers as an expert in that case type: new device, reimbursement, repair, exception, delivery, appeal or general review. Returns facts with a quote, page and speaker. |
+| **2. Checker** (optional) | `gemma4:e4b` | Called only when the first agent missed something, found conflicting values or gave a quote that failed. It reads those pages again, and only verified additions are kept. |
+| **3. Conflict** | `qwen3:4b` | When records give different values, explains whether they really disagree. It never picks a side. |
+| **4. Prediction** | `qwen3:4b` | Predicts the outcome from the same evidence. A difference from the rules is flagged for the reviewer. |
+
+**Memory:** when a reviewer corrects a fact, the specialist is told to take extra care with that field in similar cases.
+
+**Why the agents do not make the decision:** a language model can be confident and wrong, and here that could cost a
+child their hearing device. So agents read, cross-check and challenge, while written rules produce the recommendation.
+The same evidence always gives the same result, and facts found by an agent cannot lead to an approval or refusal until
+a person has checked them. The order of the agents is fixed in code so that every step can be audited.
 
 ## Technical workflow
 
@@ -39,7 +57,7 @@ flowchart TD
   subgraph READ [1. Read the papers, on this computer]
     P[PDF text: pypdfium2] --> G[Filter: ruling text and hidden instructions]
     O[Scans: Windows OCR, Docling as backup] --> G
-    G --> L[Ollama, qwen3:4b: seven specialist prompts]
+    G --> L[Ollama: specialist, checker and conflict agents]
     L --> V[Python checks: quote on the page, value in the quote]
   end
 
@@ -67,7 +85,7 @@ flowchart TD
 | Interface | Next.js, React, React Flow | Case desk, evidence graph, metrics page |
 | API | FastAPI, Pydantic | Validates every request and connects the parts |
 | Reading | pypdfium2, Windows OCR, Docling | Gets text and its position from PDFs and scans |
-| Extraction | Ollama with `qwen3:4b` | Proposes facts, each with a quote and page |
+| AI agents | Ollama with `qwen3:4b` and `gemma4:e4b` | Proposes facts, each with a quote and page |
 | Checking | Python | Rejects a fact if its quote is not on the page |
 | Decision | Open Policy Agent (Rego) | Applies the rules; the default is human review |
 | Storage | SQLite with SHA-256 hash chain | Keeps every decision and detects edits |
@@ -141,12 +159,13 @@ winget install --id open-policy-agent.opa --exact --source winget
 
 Open a new terminal so `opa` is found, then run `start.bat`. It opens http://127.0.0.1:3000. Choose case **C02**.
 
-Reading new PDFs also needs [Ollama](https://ollama.com) with `qwen3:4b`. The trained model is not in this repository;
+Reading new PDFs also needs [Ollama](https://ollama.com) with `qwen3:4b`. For the checker agent, also download
+`gemma4:e4b` and set `LOCAL_FALLBACK_ENABLED=true` in `.env`. The trained model is not in this repository;
 the sample cases work without either. More detail: [docs/SETUP.md](docs/SETUP.md). Tests: `.\.venv\Scripts\python.exe -m pytest -q`.
 
 ## Built with
 
-Python, FastAPI, Open Policy Agent (Rego), SQLite, Next.js, React, React Flow, Ollama with `qwen3:4b`, PyTorch,
+Python, FastAPI, Open Policy Agent (Rego), SQLite, Next.js, React, React Flow, Ollama with `qwen3:4b` and `gemma4:e4b`, PyTorch,
 Windows OCR, Docling (optional).
 
 **Models and data:** [InLegalBERT](https://huggingface.co/law-ai/InLegalBERT) (MIT);
