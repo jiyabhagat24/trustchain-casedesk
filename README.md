@@ -28,20 +28,7 @@ for a person when the proof is not there. **A person always makes the final deci
 Case Desk uses a **multi-agent workflow**. Each agent has one job, its own instructions and a fixed output format, and
 every agent runs on the reviewer's own computer through Ollama.
 
-```mermaid
-flowchart LR
-  P[Case papers] --> O[Orchestrator]
-  O --> S[1. Specialist agent]
-  S --> G{Quotes verified?}
-  G -->|gap, conflict or failed quote| C[2. Checker agent, second model]
-  C --> G
-  G -->|yes| X[3. Conflict agent]
-  X --> H[Person checks the facts]
-  H --> R[Rules engine]
-  R --> D[Recommendation]
-  H --> F[4. Prediction agent]
-  F -.->|agrees or disagrees| D
-```
+<img src="docs/images/agents.png" alt="How the AI agents work together: papers go to the specialist agent, quotes are verified, the checker agent re-reads problems, the conflict agent compares records, a person checks the facts, then the rules recommend and the prediction agent compares" width="520">
 
 | Agent | Model | What it does |
 |---|---|---|
@@ -59,36 +46,7 @@ a person has checked them. The order of the agents is fixed in code so that ever
 
 ## Technical workflow
 
-```mermaid
-flowchart TD
-  U[Reviewer in the browser] --> W[Next.js and React]
-  W --> API[FastAPI and Pydantic]
-
-  subgraph READ [1. Read the papers, on this computer]
-    P[PDF text: pypdfium2] --> G[Filter: ruling text and hidden instructions]
-    O[Scans: Windows OCR, Docling as backup] --> G
-    G --> L[Ollama: specialist, checker and conflict agents]
-    L --> V[Python checks: quote on the page, value in the quote]
-  end
-
-  subgraph DECIDE [2. Decide by rules]
-    R[Open Policy Agent, Rego rules] --> C[Nine evidence checks: low, medium or high]
-  end
-
-  subgraph AUDIT [3. Audit]
-    T[JSON decision trace] --> S[(SQLite, append-only hash chain)]
-    S --> X[Compare with the published outcome]
-    X --> F[Error causes, confirmed by a reviewer]
-  end
-
-  API --> P
-  API --> O
-  V --> H[Reviewer checks AI facts]
-  H --> R
-  C --> T
-  F -->|lowers confidence on similar cases| C
-  T -.-> A[Local AI prediction, advice only]
-```
+<img src="docs/images/workflow.png" alt="Technical workflow: the browser calls FastAPI, papers are read and checked locally, rules decide, and each decision is audited" width="620">
 
 | Step | Technology | What it does |
 |---|---|---|
