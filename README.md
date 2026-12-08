@@ -5,11 +5,21 @@
 SpectoV National Hackathon (SNH’26) · AI track · Challenge SNH-AI-05
 
 A child needed a cochlear implant. His father says the health ministry gave permission but his own department refused
-it, and the department says its file is incomplete. What should an officer do?
+it, and the department says it has no relevant papers. What should an officer do?
 
 Case Desk helps officers review disputes about assistive devices in India, such as hearing implants, artificial limbs
 and wheelchairs. It shows the evidence behind every recommendation, points out what conflicts or is missing, and asks
 for a person when the proof is not there. **A person always makes the final decision.**
+
+## At a glance
+
+- **Four kinds of AI agent**, using two local language models, read papers, double-check gaps, explain conflicts and predict outcomes.
+- **Every fact is traceable** to a quote, a page and the person who said it.
+- **Source checks tested on 336 real Indian government orders.** Every changed quote we planted was rejected.
+- **A model fine-tuned on 20,000 appeals** gives a separate hint: 68.6% on 2,000 unseen US cases, against 54.7% for guessing.
+- **It audits itself:** each decision is sealed, compared with the real outcome, and confirmed mistakes lower its confidence.
+
+**Contents:** [AI agents](#the-ai-agents) · [Technical workflow](#technical-workflow) · [Challenge requirements](#what-the-challenge-asks-for) · [Testing](#how-we-tested-it) · [Limits](#limits) · [Run it](#run-it)
 
 ![Decision with evidence confidence](docs/images/decision.png)
 
@@ -85,8 +95,8 @@ flowchart TD
 | Interface | Next.js, React, React Flow | Case desk, evidence graph, metrics page |
 | API | FastAPI, Pydantic | Validates every request and connects the parts |
 | Reading | pypdfium2, Windows OCR, Docling | Gets text and its position from PDFs and scans |
-| AI agents | Ollama with `qwen3:4b` and `gemma4:e4b` | Proposes facts, each with a quote and page |
-| Checking | Python | Rejects a fact if its quote is not on the page |
+| AI agents | Ollama with `qwen3:4b` and `gemma4:e4b` | Find facts, re-check gaps, explain conflicts and predict |
+| Checking | Python | Flags a fact if its quote is not on the page, so it cannot count as proof |
 | Decision | Open Policy Agent (Rego) | Applies the rules; the default is human review |
 | Storage | SQLite with SHA-256 hash chain | Keeps every decision and detects edits |
 | Learning | Python feedback rules | Lowers confidence after confirmed mistakes |
@@ -123,6 +133,8 @@ Reading a short one-page paper with the local model takes 10 to 40 seconds and a
 | Quotes taken from another case rejected | 314 of 314 |
 | Papers refused because they already contain the ruling | 331 of 336 |
 | Hidden instructions to the AI caught (new wordings) | 5 of 12 |
+
+![Metrics page in the app](docs/images/real-papers.png)
 
 Quotes must match the page word for word, so changed quotes are expected to fail. The changes were planted by us.
 
