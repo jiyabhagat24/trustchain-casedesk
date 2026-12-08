@@ -24,39 +24,13 @@ A human makes the final decision.
 
 ## 1. Set up (once)
 
-All commands are PowerShell, run from the project folder.
-
-```powershell
-cd D:\assistive-ai
-```
+Double-click `start.bat`, or follow "Run it" in the [README](../README.md#run-it). To set it up by hand, run these in
+PowerShell from the project folder:
 
 ```powershell
 py -m venv .venv
-```
-
-```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
-
-Install OPA, then open a **new** terminal so `opa` is on your PATH:
-
-```powershell
-winget install --id open-policy-agent.opa --exact --source winget
-```
-
-```powershell
-npm --prefix web install
-```
-
-Import the data (safe to repeat):
-
-```powershell
-.\.venv\Scripts\python.exe -m engine.importer
-```
-
-Create your settings file:
-
-```powershell
+cd web; npm install; cd ..
 Copy-Item .env.example .env
 ```
 
@@ -85,7 +59,7 @@ Terminal 2, the API (interactive docs at http://127.0.0.1:8000/docs):
 Terminal 3, the page at http://127.0.0.1:3000:
 
 ```powershell
-npm --prefix web run dev
+cd web; npm run dev
 ```
 
 The API has no login. Keep it on `127.0.0.1`.
@@ -196,6 +170,7 @@ AI-tagged cases can be flagged for review or exception, never approved or denied
 To see the highlighted region of the C02 scan, save the original yourself. The file name is its SHA-256:
 
 ```powershell
+New-Item -ItemType Directory -Force data\documents | Out-Null
 Invoke-WebRequest "https://cdnbbsr.s3waas.gov.in/s39fb7b048c96d44a0337f049e0a61ff06/uploads/2024/08/202408101601535305.pdf" -OutFile data\documents\855b4c77853ceebd811fb8752a6647732b771d1fb6311b69426e21864407e7c6.pdf
 ```
 

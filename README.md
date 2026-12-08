@@ -118,20 +118,65 @@ The Indian models did not clearly beat guessing, so the app does not use them.
 
 ## Run it
 
-You need Windows, Python 3.12 or newer, Node.js 20 or newer and [OPA](https://www.openpolicyagent.org/).
+**No API key, password or account is needed.** You need Windows 10 or 11 and an internet connection for the first run.
+
+**1. Install the three tools** (skip any you already have). In PowerShell:
 
 ```powershell
-py -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-npm --prefix web install
+winget install Python.Python.3.13
+winget install OpenJS.NodeJS.LTS
 winget install --id open-policy-agent.opa --exact --source winget
 ```
 
-Open a new terminal so `opa` is found, then run `start.bat`. It opens http://127.0.0.1:3000. Choose case **C02**.
+**2. Get the project.** Click **Code > Download ZIP** above and extract it, or run:
 
-Reading new PDFs also needs [Ollama](https://ollama.com) with `qwen3:4b`. For the checker agent, also download
-`gemma4:e4b` and set `LOCAL_FALLBACK_ENABLED=true` in `.env`. The trained model is not in this repository;
-the sample cases work without either. More detail: [docs/SETUP.md](docs/SETUP.md). Tests: `.\.venv\Scripts\python.exe -m pytest -q`.
+```powershell
+git clone https://github.com/jiyabhagat24/trustchain-casedesk.git
+```
+
+**3. Double-click `start.bat`.** The first run creates the settings file, installs the packages and takes a few minutes.
+Three windows open and must stay open. The app then opens at http://127.0.0.1:3000.
+
+**4. Try it:** choose case **C02**, read steps 2 to 4, press **Save decision trace**, then **Compare with real decision**.
+**Metrics** in the side menu shows the test results.
+
+### Settings (`.env`)
+
+`start.bat` makes `.env` from [`.env.example`](.env.example). The defaults work, so nothing has to be changed.
+
+| Setting | Default | What it does |
+|---|---|---|
+| `OPA_URL` | `http://127.0.0.1:8181` | Where the rules engine runs |
+| `DATABASE_URL` | empty | Empty uses a local SQLite file |
+| `SHOW_SAMPLE_CASES` | `true` | Lists the nine sample cases |
+| `OLLAMA_URL` | `http://127.0.0.1:11434` | Where the local AI runs |
+| `LOCAL_MODEL` | `qwen3:4b` | Model for the specialist, conflict and prediction agents |
+| `LOCAL_FALLBACK_ENABLED` | `false` | `true` turns on the checker agent (`gemma4:e4b`) |
+| `TAVILY_API_KEY` | empty | Optional web search for official rules |
+
+The other settings in the file are optional extras and are off.
+
+### Turn on the AI agents (optional)
+
+The sample cases, rules, evidence graph and audit work without this. To read new PDFs or run a new prediction, install
+[Ollama](https://ollama.com/download) and download the model (2.5 GB):
+
+```powershell
+ollama pull qwen3:4b
+```
+
+For the checker agent, also run `ollama pull gemma4:e4b` (6.6 GB), set `LOCAL_FALLBACK_ENABLED=true` in `.env` and
+restart. 16 GB of RAM is recommended. The fine-tuned InLegalBERT model is not in this repository because of its size,
+so its hint on the Metrics page is unavailable.
+
+### If something goes wrong
+
+- **A tool is "missing":** install it with the command shown, then open `start.bat` again.
+- **The page says the app did not answer:** wait a minute, check that the three windows are open, then refresh.
+- **A source says "no picture":** the original orders are not in this repository. [docs/SETUP.md](docs/SETUP.md#source-pages-in-the-ui) shows how to add the one for C02.
+- **Windows warns about `start.bat`:** choose **More info > Run anyway**. It is a short text file you can read first.
+
+Run the tests with `.\.venv\Scripts\python.exe -m pytest -q`. More detail: [docs/SETUP.md](docs/SETUP.md).
 
 ## Built with
 
