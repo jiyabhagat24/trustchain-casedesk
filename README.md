@@ -29,6 +29,54 @@ flowchart LR
 The AI only reads papers and suggests. Written rules make the recommendation, so the same evidence always gives the
 same result. Facts proposed by AI cannot lead to an approval or refusal until a person has checked them.
 
+## Technical workflow
+
+```mermaid
+flowchart TD
+  U[Reviewer in the browser] --> W[Next.js and React]
+  W --> API[FastAPI and Pydantic]
+
+  subgraph READ [1. Read the papers, on this computer]
+    P[PDF text: pypdfium2] --> G[Filter: ruling text and hidden instructions]
+    O[Scans: Windows OCR, Docling as backup] --> G
+    G --> L[Ollama, qwen3:4b: seven specialist prompts]
+    L --> V[Python checks: quote on the page, value in the quote]
+  end
+
+  subgraph DECIDE [2. Decide by rules]
+    R[Open Policy Agent, Rego rules] --> C[Nine evidence checks: low, medium or high]
+  end
+
+  subgraph AUDIT [3. Audit]
+    T[JSON decision trace] --> S[(SQLite, append-only hash chain)]
+    S --> X[Compare with the published outcome]
+    X --> F[Error causes, confirmed by a reviewer]
+  end
+
+  API --> P
+  API --> O
+  V --> H[Reviewer checks AI facts]
+  H --> R
+  C --> T
+  F -->|lowers confidence on similar cases| C
+  T -.-> A[Local AI prediction, advice only]
+```
+
+| Step | Technology | What it does |
+|---|---|---|
+| Interface | Next.js, React, React Flow | Case desk, evidence graph, metrics page |
+| API | FastAPI, Pydantic | Validates every request and connects the parts |
+| Reading | pypdfium2, Windows OCR, Docling | Gets text and its position from PDFs and scans |
+| Extraction | Ollama with `qwen3:4b` | Proposes facts, each with a quote and page |
+| Checking | Python | Rejects a fact if its quote is not on the page |
+| Decision | Open Policy Agent (Rego) | Applies the rules; the default is human review |
+| Storage | SQLite with SHA-256 hash chain | Keeps every decision and detects edits |
+| Learning | Python feedback rules | Lowers confidence after confirmed mistakes |
+| Trained model | InLegalBERT, PyTorch | Separate hint from US appeals; never changes a decision |
+
+Measured on an Intel i7-1355U laptop with 16 GB RAM and no graphics card: the rules decide case C02 in about 25 ms.
+Reading a short one-page paper with the local model takes 10 to 40 seconds and about 550 to 660 tokens.
+
 ## What the challenge asks for
 
 | Requirement | In Case Desk |
